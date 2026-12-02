@@ -1,0 +1,3970 @@
+{
+  "schema_version": 3,
+  "project": "Howrah Bridge - conceptual model",
+  "code_basis": "Legacy reference demo: NSCP Volume II\u2014Bridges, 2nd Ed. (1997), with AASHTO Standard Specifications for Highway Bridges, 16th Ed. (1996), as cited in published bridge general notes. This is not NSCP 2015 Volume I building-combination compliance, not verified as current/applicable to Howrah Bridge, and not an actual bridge assessment.",
+  "unit_system": "SI (m, N, Pa, kg)",
+  "materials": {
+    "DEMO_STEEL": {
+      "E_MPa": 200000.0,
+      "G_MPa": 76923.0,
+      "density_kg_m3": 7850.0,
+      "Fy_MPa": 250.0,
+      "Fu_MPa": 400.0,
+      "alpha_per_C": 1.2e-05,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT VERIFIED FOR HOWRAH BRIDGE",
+      "source_note": "Generic tutorial placeholder only. Replace with verified project material data."
+    }
+  },
+  "sections": {
+    "DEMO_BOTTOM_TRANSVERSE": {
+      "A_mm2": 45000.0,
+      "Iy_mm4": 12000000000.0,
+      "Iz_mm4": 6000000000.0,
+      "J_mm4": 3000000000.0,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT A BRIDGE SECTION",
+      "source_note": "Synthetic tutorial placeholder. Replace with verified section schedule."
+    },
+    "DEMO_DECK_CHORD": {
+      "A_mm2": 60000.0,
+      "Iy_mm4": 15000000000.0,
+      "Iz_mm4": 7000000000.0,
+      "J_mm4": 4000000000.0,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT A BRIDGE SECTION",
+      "source_note": "Synthetic tutorial placeholder. Replace with verified section schedule."
+    },
+    "DEMO_DECK_HANGER": {
+      "A_mm2": 18000.0,
+      "Iy_mm4": 2000000000.0,
+      "Iz_mm4": 2000000000.0,
+      "J_mm4": 1000000000.0,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT A BRIDGE SECTION",
+      "source_note": "Synthetic tutorial placeholder. Replace with verified section schedule."
+    },
+    "DEMO_DECK_PLAN_BRACE": {
+      "A_mm2": 22000.0,
+      "Iy_mm4": 3000000000.0,
+      "Iz_mm4": 2000000000.0,
+      "J_mm4": 1000000000.0,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT A BRIDGE SECTION",
+      "source_note": "Synthetic tutorial placeholder. Replace with verified section schedule."
+    },
+    "DEMO_DECK_WEB": {
+      "A_mm2": 28000.0,
+      "Iy_mm4": 5000000000.0,
+      "Iz_mm4": 3000000000.0,
+      "J_mm4": 1500000000.0,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT A BRIDGE SECTION",
+      "source_note": "Synthetic tutorial placeholder. Replace with verified section schedule."
+    },
+    "DEMO_FLOOR_BEAM": {
+      "A_mm2": 50000.0,
+      "Iy_mm4": 18000000000.0,
+      "Iz_mm4": 7000000000.0,
+      "J_mm4": 4000000000.0,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT A BRIDGE SECTION",
+      "source_note": "Synthetic tutorial placeholder. Replace with verified section schedule."
+    },
+    "DEMO_LOWER_CHORD": {
+      "A_mm2": 100000.0,
+      "Iy_mm4": 45000000000.0,
+      "Iz_mm4": 22000000000.0,
+      "J_mm4": 10000000000.0,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT A BRIDGE SECTION",
+      "source_note": "Synthetic tutorial placeholder. Replace with verified section schedule."
+    },
+    "DEMO_MAIN_DIAGONAL": {
+      "A_mm2": 65000.0,
+      "Iy_mm4": 20000000000.0,
+      "Iz_mm4": 10000000000.0,
+      "J_mm4": 5000000000.0,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT A BRIDGE SECTION",
+      "source_note": "Synthetic tutorial placeholder. Replace with verified section schedule."
+    },
+    "DEMO_PIER": {
+      "A_mm2": 220000.0,
+      "Iy_mm4": 220000000000.0,
+      "Iz_mm4": 180000000000.0,
+      "J_mm4": 80000000000.0,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT A BRIDGE SECTION",
+      "source_note": "Synthetic tutorial placeholder. Replace with verified section schedule."
+    },
+    "DEMO_SECONDARY_POST": {
+      "A_mm2": 35000.0,
+      "Iy_mm4": 8000000000.0,
+      "Iz_mm4": 5000000000.0,
+      "J_mm4": 2500000000.0,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT A BRIDGE SECTION",
+      "source_note": "Synthetic tutorial placeholder. Replace with verified section schedule."
+    },
+    "DEMO_TOP_LATERAL": {
+      "A_mm2": 20000.0,
+      "Iy_mm4": 3000000000.0,
+      "Iz_mm4": 2000000000.0,
+      "J_mm4": 1000000000.0,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT A BRIDGE SECTION",
+      "source_note": "Synthetic tutorial placeholder. Replace with verified section schedule."
+    },
+    "DEMO_TOP_TRANSVERSE": {
+      "A_mm2": 45000.0,
+      "Iy_mm4": 12000000000.0,
+      "Iz_mm4": 6000000000.0,
+      "J_mm4": 3000000000.0,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT A BRIDGE SECTION",
+      "source_note": "Synthetic tutorial placeholder. Replace with verified section schedule."
+    },
+    "DEMO_UPPER_CHORD": {
+      "A_mm2": 90000.0,
+      "Iy_mm4": 40000000000.0,
+      "Iz_mm4": 20000000000.0,
+      "J_mm4": 9000000000.0,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT A BRIDGE SECTION",
+      "source_note": "Synthetic tutorial placeholder. Replace with verified section schedule."
+    },
+    "DEMO_WEB_TIE": {
+      "A_mm2": 30000.0,
+      "Iy_mm4": 6000000000.0,
+      "Iz_mm4": 4000000000.0,
+      "J_mm4": 2000000000.0,
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 NOT A BRIDGE SECTION",
+      "source_note": "Synthetic tutorial placeholder. Replace with verified section schedule."
+    }
+  },
+  "group_assignments": {
+    "BOTTOM_TRANSVERSE": {
+      "material_id": "DEMO_STEEL",
+      "section_id": "DEMO_BOTTOM_TRANSVERSE",
+      "element_type": "FRAME",
+      "beta_deg": 0.0,
+      "release_i": "000000",
+      "release_j": "000000",
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 REVIEW BEFORE ENGINEERING USE"
+    },
+    "DECK_CHORD": {
+      "material_id": "DEMO_STEEL",
+      "section_id": "DEMO_DECK_CHORD",
+      "element_type": "FRAME",
+      "beta_deg": 0.0,
+      "release_i": "000000",
+      "release_j": "000000",
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 REVIEW BEFORE ENGINEERING USE"
+    },
+    "DECK_HANGER": {
+      "material_id": "DEMO_STEEL",
+      "section_id": "DEMO_DECK_HANGER",
+      "element_type": "FRAME",
+      "beta_deg": 0.0,
+      "release_i": "000000",
+      "release_j": "000000",
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 REVIEW BEFORE ENGINEERING USE"
+    },
+    "DECK_PLAN_BRACE": {
+      "material_id": "DEMO_STEEL",
+      "section_id": "DEMO_DECK_PLAN_BRACE",
+      "element_type": "FRAME",
+      "beta_deg": 0.0,
+      "release_i": "000000",
+      "release_j": "000000",
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 REVIEW BEFORE ENGINEERING USE"
+    },
+    "DECK_WEB": {
+      "material_id": "DEMO_STEEL",
+      "section_id": "DEMO_DECK_WEB",
+      "element_type": "FRAME",
+      "beta_deg": 0.0,
+      "release_i": "000000",
+      "release_j": "000000",
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 REVIEW BEFORE ENGINEERING USE"
+    },
+    "FLOOR_BEAM": {
+      "material_id": "DEMO_STEEL",
+      "section_id": "DEMO_FLOOR_BEAM",
+      "element_type": "FRAME",
+      "beta_deg": 0.0,
+      "release_i": "000000",
+      "release_j": "000000",
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 REVIEW BEFORE ENGINEERING USE"
+    },
+    "LOWER_CHORD": {
+      "material_id": "DEMO_STEEL",
+      "section_id": "DEMO_LOWER_CHORD",
+      "element_type": "FRAME",
+      "beta_deg": 0.0,
+      "release_i": "000000",
+      "release_j": "000000",
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 REVIEW BEFORE ENGINEERING USE"
+    },
+    "MAIN_DIAGONAL": {
+      "material_id": "DEMO_STEEL",
+      "section_id": "DEMO_MAIN_DIAGONAL",
+      "element_type": "FRAME",
+      "beta_deg": 0.0,
+      "release_i": "000000",
+      "release_j": "000000",
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 REVIEW BEFORE ENGINEERING USE"
+    },
+    "PIER": {
+      "material_id": "DEMO_STEEL",
+      "section_id": "DEMO_PIER",
+      "element_type": "FRAME",
+      "beta_deg": 0.0,
+      "release_i": "000000",
+      "release_j": "000000",
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 REVIEW BEFORE ENGINEERING USE"
+    },
+    "SECONDARY_POST": {
+      "material_id": "DEMO_STEEL",
+      "section_id": "DEMO_SECONDARY_POST",
+      "element_type": "FRAME",
+      "beta_deg": 0.0,
+      "release_i": "000000",
+      "release_j": "000000",
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 REVIEW BEFORE ENGINEERING USE"
+    },
+    "TOP_LATERAL": {
+      "material_id": "DEMO_STEEL",
+      "section_id": "DEMO_TOP_LATERAL",
+      "element_type": "FRAME",
+      "beta_deg": 0.0,
+      "release_i": "000000",
+      "release_j": "000000",
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 REVIEW BEFORE ENGINEERING USE"
+    },
+    "TOP_TRANSVERSE": {
+      "material_id": "DEMO_STEEL",
+      "section_id": "DEMO_TOP_TRANSVERSE",
+      "element_type": "FRAME",
+      "beta_deg": 0.0,
+      "release_i": "000000",
+      "release_j": "000000",
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 REVIEW BEFORE ENGINEERING USE"
+    },
+    "UPPER_CHORD": {
+      "material_id": "DEMO_STEEL",
+      "section_id": "DEMO_UPPER_CHORD",
+      "element_type": "FRAME",
+      "beta_deg": 0.0,
+      "release_i": "000000",
+      "release_j": "000000",
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 REVIEW BEFORE ENGINEERING USE"
+    },
+    "WEB_TIE": {
+      "material_id": "DEMO_STEEL",
+      "section_id": "DEMO_WEB_TIE",
+      "element_type": "FRAME",
+      "beta_deg": 0.0,
+      "release_i": "000000",
+      "release_j": "000000",
+      "status": "HYPOTHETICAL DEMO DEFAULT \u2014 REVIEW BEFORE ENGINEERING USE"
+    }
+  },
+  "member_overrides": {},
+  "support_springs": {},
+  "support_restraints": {
+    "369": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "370": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "246": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "294": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "494": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "495": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "371": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "419": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ]
+  },
+  "load_cases": [
+    {
+      "id": 1,
+      "name": "DEAD \u2014 structural self-weight",
+      "category": "DEAD",
+      "self_weight_factor": 1.0,
+      "nodal_loads": [],
+      "uniform_member_loads": [],
+      "point_member_loads": [],
+      "status": "DEMO: density 7,850 kg/m3; section areas remain synthetic placeholders."
+    },
+    {
+      "id": 2,
+      "name": "DEAD \u2014 wearing surface 1.10 kN/m2",
+      "category": "DEAD",
+      "self_weight_factor": 0.0,
+      "nodal_loads": [],
+      "uniform_member_loads": [
+        {
+          "member_id": 145,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -6806.25,
+          "system": "global"
+        },
+        {
+          "member_id": 146,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -6806.25,
+          "system": "global"
+        },
+        {
+          "member_id": 147,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 148,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 149,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 150,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 151,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 152,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 153,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 154,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 155,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 156,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 157,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 158,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 159,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 160,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 161,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -14676.750000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 162,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -14676.750000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 163,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 164,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 165,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 166,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 167,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 168,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 169,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 170,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 171,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 172,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 173,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15740.99999999997,
+          "system": "global"
+        },
+        {
+          "member_id": 174,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15740.99999999997,
+          "system": "global"
+        },
+        {
+          "member_id": 175,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 176,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 177,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 178,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 179,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 180,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000002,
+          "system": "global"
+        },
+        {
+          "member_id": 181,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15708.000000000033,
+          "system": "global"
+        },
+        {
+          "member_id": 182,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15708.000000000033,
+          "system": "global"
+        },
+        {
+          "member_id": 183,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 184,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 185,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 186,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 187,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 188,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 189,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 190,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 191,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 192,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 195,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 196,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 197,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 198,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 199,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 200,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 201,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 202,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 203,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 204,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15675.0,
+          "system": "global"
+        },
+        {
+          "member_id": 205,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15707.99999999997,
+          "system": "global"
+        },
+        {
+          "member_id": 206,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15707.99999999997,
+          "system": "global"
+        },
+        {
+          "member_id": 207,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000065,
+          "system": "global"
+        },
+        {
+          "member_id": 208,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000065,
+          "system": "global"
+        },
+        {
+          "member_id": 209,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15740.99999999994,
+          "system": "global"
+        },
+        {
+          "member_id": 210,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15740.99999999994,
+          "system": "global"
+        },
+        {
+          "member_id": 211,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15740.99999999994,
+          "system": "global"
+        },
+        {
+          "member_id": 212,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15740.99999999994,
+          "system": "global"
+        },
+        {
+          "member_id": 213,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000065,
+          "system": "global"
+        },
+        {
+          "member_id": 214,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000065,
+          "system": "global"
+        },
+        {
+          "member_id": 215,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15740.99999999994,
+          "system": "global"
+        },
+        {
+          "member_id": 216,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15740.99999999994,
+          "system": "global"
+        },
+        {
+          "member_id": 217,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000065,
+          "system": "global"
+        },
+        {
+          "member_id": 218,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000065,
+          "system": "global"
+        },
+        {
+          "member_id": 219,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15740.99999999994,
+          "system": "global"
+        },
+        {
+          "member_id": 220,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15740.99999999994,
+          "system": "global"
+        },
+        {
+          "member_id": 221,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000065,
+          "system": "global"
+        },
+        {
+          "member_id": 222,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000065,
+          "system": "global"
+        },
+        {
+          "member_id": 223,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000065,
+          "system": "global"
+        },
+        {
+          "member_id": 224,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -15741.000000000065,
+          "system": "global"
+        },
+        {
+          "member_id": 225,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -14676.74999999997,
+          "system": "global"
+        },
+        {
+          "member_id": 226,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -14676.74999999997,
+          "system": "global"
+        },
+        {
+          "member_id": 227,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 228,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 229,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 230,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 231,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 232,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 233,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 234,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 235,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 236,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 237,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 238,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 239,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 240,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -13612.5,
+          "system": "global"
+        },
+        {
+          "member_id": 241,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -6806.25,
+          "system": "global"
+        },
+        {
+          "member_id": 242,
+          "wx_N_m": 0.0,
+          "wy_N_m": 0.0,
+          "wz_N_m": -6806.25,
+          "system": "global"
+        }
+      ],
+      "point_member_loads": [],
+      "status": "REFERENCE VALUE from published bridge design notes citing NSCP Vol II 1997; applied over full 25 m model width as a demo assumption."
+    },
+    {
+      "id": 3,
+      "name": "LIVE \u2014 MS18/HS20 stationary truck",
+      "category": "LIVE",
+      "self_weight_factor": 0.0,
+      "nodal_loads": [],
+      "uniform_member_loads": [],
+      "point_member_loads": [
+        {
+          "member_id": 191,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -10787.368421052657,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -7212.631578947342,
+          "system": "global"
+        },
+        {
+          "member_id": 192,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -10787.368421052657,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -7212.631578947342,
+          "system": "global"
+        },
+        {
+          "member_id": 191,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -21574.736842105172,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -50425.26315789483,
+          "system": "global"
+        },
+        {
+          "member_id": 192,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -21574.736842105172,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -50425.26315789483,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -72000.0,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -72000.0,
+          "system": "global"
+        }
+      ],
+      "status": "NSCP Vol II 1997 / AASHTO 16th Ed reference truck: 36/144/144 kN axles; one centered lane; fixed illustrative position; not a moving-load envelope."
+    },
+    {
+      "id": 4,
+      "name": "IMPACT \u2014 MS18 truck increment (3.08%)",
+      "category": "IMPACT",
+      "self_weight_factor": 0.0,
+      "nodal_loads": [],
+      "uniform_member_loads": [],
+      "point_member_loads": [
+        {
+          "member_id": 191,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -331.91902834008175,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -221.92712550607206,
+          "system": "global"
+        },
+        {
+          "member_id": 192,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -331.91902834008175,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -221.92712550607206,
+          "system": "global"
+        },
+        {
+          "member_id": 191,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -663.8380566801591,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -1551.5465587044562,
+          "system": "global"
+        },
+        {
+          "member_id": 192,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -663.8380566801591,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -1551.5465587044562,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2215.3846153846152,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2215.3846153846152,
+          "system": "global"
+        }
+      ],
+      "status": "I=15.24/(L+38.1), capped at 0.30; L=457.2 m assumed. Effect-specific loaded length may differ."
+    },
+    {
+      "id": 5,
+      "name": "LIVE \u2014 MS18 lane, moment case (9.4 kN/m + 80 kN)",
+      "category": "LIVE",
+      "self_weight_factor": 0.0,
+      "nodal_loads": [],
+      "uniform_member_loads": [],
+      "point_member_loads": [
+        {
+          "member_id": 161,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -33628.49999999987,
+          "system": "global"
+        },
+        {
+          "member_id": 162,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -33628.49999999987,
+          "system": "global"
+        },
+        {
+          "member_id": 163,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 164,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 165,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 166,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 167,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 168,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 169,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 170,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 171,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 172,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 173,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999988,
+          "system": "global"
+        },
+        {
+          "member_id": 174,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999988,
+          "system": "global"
+        },
+        {
+          "member_id": 175,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 176,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 177,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 178,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 179,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 180,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 181,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67116.00000000015,
+          "system": "global"
+        },
+        {
+          "member_id": 182,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67116.00000000015,
+          "system": "global"
+        },
+        {
+          "member_id": 183,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 184,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 185,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 186,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 187,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 188,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 189,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 190,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 191,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 192,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 195,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 196,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 197,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 198,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 199,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 200,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 201,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 202,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 203,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 204,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 205,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67115.99999999987,
+          "system": "global"
+        },
+        {
+          "member_id": 206,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67115.99999999987,
+          "system": "global"
+        },
+        {
+          "member_id": 207,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 208,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 209,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 210,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 211,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 212,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 213,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 214,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 215,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 216,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 217,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 218,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 219,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 220,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 221,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 222,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 223,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 224,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 225,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -33628.49999999987,
+          "system": "global"
+        },
+        {
+          "member_id": 226,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -33628.49999999987,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -40000.0,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -40000.0,
+          "system": "global"
+        }
+      ],
+      "status": "Legacy MS18 lane alternative: 9.4 kN/m plus 80 kN moment concentration; one lane; simplified single placement."
+    },
+    {
+      "id": 6,
+      "name": "IMPACT \u2014 MS18 lane moment increment (3.08%)",
+      "category": "IMPACT",
+      "self_weight_factor": 0.0,
+      "nodal_loads": [],
+      "uniform_member_loads": [],
+      "point_member_loads": [
+        {
+          "member_id": 161,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -1034.7230769230728,
+          "system": "global"
+        },
+        {
+          "member_id": 162,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -1034.7230769230728,
+          "system": "global"
+        },
+        {
+          "member_id": 163,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 164,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 165,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 166,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 167,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 168,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 169,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 170,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 171,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 172,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 173,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.44615384615,
+          "system": "global"
+        },
+        {
+          "member_id": 174,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.44615384615,
+          "system": "global"
+        },
+        {
+          "member_id": 175,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 176,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 177,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 178,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 179,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 180,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 181,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2065.1076923076967,
+          "system": "global"
+        },
+        {
+          "member_id": 182,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2065.1076923076967,
+          "system": "global"
+        },
+        {
+          "member_id": 183,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 184,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 185,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 186,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 187,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 188,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 189,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 190,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 191,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 192,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 195,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 196,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 197,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 198,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 199,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 200,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 201,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 202,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 203,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 204,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 205,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2065.107692307688,
+          "system": "global"
+        },
+        {
+          "member_id": 206,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2065.107692307688,
+          "system": "global"
+        },
+        {
+          "member_id": 207,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 208,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 209,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 210,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 211,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 212,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 213,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 214,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 215,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 216,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 217,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 218,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 219,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 220,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 221,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 222,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 223,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 224,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 225,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -1034.7230769230728,
+          "system": "global"
+        },
+        {
+          "member_id": 226,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -1034.7230769230728,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -1230.7692307692307,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -1230.7692307692307,
+          "system": "global"
+        }
+      ],
+      "status": "Impact increment for the separate lane-moment case; uses the assumed 457.2 m main-span length."
+    },
+    {
+      "id": 7,
+      "name": "LIVE \u2014 MS18 lane, shear case (9.4 kN/m + 116 kN)",
+      "category": "LIVE",
+      "self_weight_factor": 0.0,
+      "nodal_loads": [],
+      "uniform_member_loads": [],
+      "point_member_loads": [
+        {
+          "member_id": 161,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -33628.49999999987,
+          "system": "global"
+        },
+        {
+          "member_id": 162,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -33628.49999999987,
+          "system": "global"
+        },
+        {
+          "member_id": 163,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 164,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 165,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 166,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 167,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 168,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 169,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 170,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 171,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 172,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 173,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999988,
+          "system": "global"
+        },
+        {
+          "member_id": 174,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999988,
+          "system": "global"
+        },
+        {
+          "member_id": 175,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 176,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 177,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 178,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 179,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 180,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000001,
+          "system": "global"
+        },
+        {
+          "member_id": 181,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67116.00000000015,
+          "system": "global"
+        },
+        {
+          "member_id": 182,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67116.00000000015,
+          "system": "global"
+        },
+        {
+          "member_id": 183,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 184,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 185,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 186,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 187,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 188,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 189,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 190,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 191,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 192,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 195,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 196,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 197,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 198,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 199,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 200,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 201,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 202,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 203,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 204,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -66975.0,
+          "system": "global"
+        },
+        {
+          "member_id": 205,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67115.99999999987,
+          "system": "global"
+        },
+        {
+          "member_id": 206,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67115.99999999987,
+          "system": "global"
+        },
+        {
+          "member_id": 207,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 208,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 209,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 210,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 211,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 212,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 213,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 214,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 215,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 216,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 217,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 218,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 219,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 220,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67256.99999999974,
+          "system": "global"
+        },
+        {
+          "member_id": 221,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 222,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 223,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 224,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -67257.00000000028,
+          "system": "global"
+        },
+        {
+          "member_id": 225,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -33628.49999999987,
+          "system": "global"
+        },
+        {
+          "member_id": 226,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -33628.49999999987,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -58000.0,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -58000.0,
+          "system": "global"
+        }
+      ],
+      "status": "Legacy MS18 lane alternative: 9.4 kN/m plus 116 kN shear concentration; one lane; simplified single placement."
+    },
+    {
+      "id": 8,
+      "name": "IMPACT \u2014 MS18 lane shear increment (3.08%)",
+      "category": "IMPACT",
+      "self_weight_factor": 0.0,
+      "nodal_loads": [],
+      "uniform_member_loads": [],
+      "point_member_loads": [
+        {
+          "member_id": 161,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -1034.7230769230728,
+          "system": "global"
+        },
+        {
+          "member_id": 162,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -1034.7230769230728,
+          "system": "global"
+        },
+        {
+          "member_id": 163,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 164,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 165,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 166,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 167,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 168,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 169,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 170,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 171,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 172,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 173,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.44615384615,
+          "system": "global"
+        },
+        {
+          "member_id": 174,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.44615384615,
+          "system": "global"
+        },
+        {
+          "member_id": 175,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 176,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 177,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 178,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 179,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 180,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.446153846154,
+          "system": "global"
+        },
+        {
+          "member_id": 181,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2065.1076923076967,
+          "system": "global"
+        },
+        {
+          "member_id": 182,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2065.1076923076967,
+          "system": "global"
+        },
+        {
+          "member_id": 183,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 184,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 185,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 186,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 187,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 188,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 189,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 190,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 191,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 192,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 195,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 196,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 197,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 198,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 199,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 200,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 201,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 202,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 203,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 204,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2060.7692307692305,
+          "system": "global"
+        },
+        {
+          "member_id": 205,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2065.107692307688,
+          "system": "global"
+        },
+        {
+          "member_id": 206,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2065.107692307688,
+          "system": "global"
+        },
+        {
+          "member_id": 207,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 208,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 209,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 210,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 211,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 212,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 213,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 214,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 215,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 216,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 217,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 218,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 219,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 220,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461455,
+          "system": "global"
+        },
+        {
+          "member_id": 221,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 222,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 223,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 224,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -2069.4461538461624,
+          "system": "global"
+        },
+        {
+          "member_id": 225,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -1034.7230769230728,
+          "system": "global"
+        },
+        {
+          "member_id": 226,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -1034.7230769230728,
+          "system": "global"
+        },
+        {
+          "member_id": 193,
+          "distance_m": 11.6,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -1784.6153846153845,
+          "system": "global"
+        },
+        {
+          "member_id": 194,
+          "distance_m": 0.9000000000000001,
+          "px_N": 0.0,
+          "py_N": 0.0,
+          "pz_N": -1784.6153846153845,
+          "system": "global"
+        }
+      ],
+      "status": "Impact increment for the separate lane-shear case; uses the assumed 457.2 m main-span length."
+    },
+    {
+      "id": 9,
+      "name": "LONGITUDINAL \u2014 5% MS18 lane braking (no impact)",
+      "category": "LONGITUDINAL",
+      "self_weight_factor": 0.0,
+      "nodal_loads": [
+        {
+          "node_id": 58,
+          "fx_N": 3362.849999999987,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 6053.129999999977,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 59,
+          "fx_N": 6725.700000000001,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.260000000002,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 60,
+          "fx_N": 6725.700000000001,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.260000000002,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 61,
+          "fx_N": 6725.700000000001,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.260000000002,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 62,
+          "fx_N": 6725.700000000001,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.260000000002,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 63,
+          "fx_N": 6725.700000000001,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.260000000002,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 64,
+          "fx_N": 6725.699999999988,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.259999999978,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 65,
+          "fx_N": 6725.700000000001,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.260000000002,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 66,
+          "fx_N": 6725.700000000001,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.260000000002,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 67,
+          "fx_N": 6725.700000000001,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.260000000002,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 68,
+          "fx_N": 6711.600000000014,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12080.880000000025,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 69,
+          "fx_N": 6697.5,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12055.5,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 70,
+          "fx_N": 6697.5,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12055.5,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 71,
+          "fx_N": 6697.5,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12055.5,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 72,
+          "fx_N": 6697.5,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12055.5,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 73,
+          "fx_N": 6697.5,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12055.5,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 74,
+          "fx_N": 6697.5,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12055.5,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 75,
+          "fx_N": 6697.5,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12055.5,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 76,
+          "fx_N": 6697.5,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12055.5,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 77,
+          "fx_N": 6697.5,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12055.5,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 78,
+          "fx_N": 6697.5,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12055.5,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 79,
+          "fx_N": 6697.5,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12055.5,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 80,
+          "fx_N": 6711.599999999988,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12080.879999999977,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 81,
+          "fx_N": 6725.700000000028,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.260000000051,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 82,
+          "fx_N": 6725.699999999974,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.259999999955,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 83,
+          "fx_N": 6725.699999999974,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.259999999955,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 84,
+          "fx_N": 6725.700000000028,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.260000000051,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 85,
+          "fx_N": 6725.699999999974,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.259999999955,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 86,
+          "fx_N": 6725.700000000028,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.260000000051,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 87,
+          "fx_N": 6725.699999999974,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.259999999955,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 88,
+          "fx_N": 6725.700000000028,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.260000000051,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 89,
+          "fx_N": 6725.700000000028,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 12106.260000000051,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 90,
+          "fx_N": 3362.849999999987,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 6053.129999999977,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 73,
+          "fx_N": 0.0,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 0.0,
+          "mz_Nm": 0.0
+        },
+        {
+          "node_id": 74,
+          "fx_N": 4000.0,
+          "fy_N": 0.0,
+          "fz_N": 0.0,
+          "mx_Nm": 0.0,
+          "my_Nm": 7200.0,
+          "mz_Nm": 0.0
+        }
+      ],
+      "uniform_member_loads": [],
+      "point_member_loads": [],
+      "status": "NSCP Vol II Art. 3.9 reference: 5% of lane load + moment concentration, without impact; one lane, +X, 1.80 m load-height couple."
+    },
+    {
+      "id": 10,
+      "name": "STREAM FLOW \u2014 unassigned (SF=0 demo placeholder)",
+      "category": "HYDRAULIC",
+      "self_weight_factor": 0.0,
+      "nodal_loads": [],
+      "uniform_member_loads": [],
+      "point_member_loads": [],
+      "assumed_zero": true,
+      "status": "UNASSIGNED: no river velocity, water level, debris or hydraulic load basis. Zero only for partial demo combinations; add verified hydraulic actions here when available."
+    },
+    {
+      "id": 11,
+      "name": "EARTHQUAKE \u2014 unassigned",
+      "category": "SEISMIC",
+      "self_weight_factor": 0.0,
+      "nodal_loads": [],
+      "uniform_member_loads": [],
+      "point_member_loads": [],
+      "enabled": false,
+      "status": "DISABLED: site seismic hazard, ground conditions and support/link behavior are not established."
+    },
+    {
+      "id": 12,
+      "name": "WIND \u2014 unassigned",
+      "category": "WIND",
+      "self_weight_factor": 0.0,
+      "nodal_loads": [],
+      "uniform_member_loads": [],
+      "point_member_loads": [],
+      "enabled": false,
+      "status": "DISABLED: design wind speed, exposure, gust, aerodynamic coefficients and wind directions are not established."
+    },
+    {
+      "id": 13,
+      "name": "SIDEWALK LIVE LOAD \u2014 unassigned",
+      "category": "PEDESTRIAN",
+      "self_weight_factor": 0.0,
+      "nodal_loads": [],
+      "uniform_member_loads": [],
+      "point_member_loads": [],
+      "enabled": false,
+      "status": "DISABLED: sidewalk width and long-span pedestrian-load reduction have not been established for this model."
+    },
+    {
+      "id": 14,
+      "name": "TEMPERATURE \u2014 unassigned",
+      "category": "TEMPERATURE",
+      "self_weight_factor": 0.0,
+      "nodal_loads": [],
+      "uniform_member_loads": [],
+      "point_member_loads": [],
+      "enabled": false,
+      "status": "DISABLED: site temperature range, installation temperature and deck gradient are unknown."
+    }
+  ],
+  "combinations": [
+    {
+      "id": 1,
+      "name": "NSCP Vol II 1997 Group I \u2014 MS18 truck (SF=0 partial demo)",
+      "factors": {
+        "1": 1.3,
+        "2": 1.3,
+        "3": 2.171,
+        "4": 2.171,
+        "10": 1.3
+      },
+      "enabled": true,
+      "complete": false,
+      "basis": "1.3[1.0D + 1.67(L+I) + 1.0SF]; SF is explicitly assumed zero in this partial demo."
+    },
+    {
+      "id": 2,
+      "name": "NSCP Vol II 1997 Group IB \u2014 MS18 truck (SF=0 partial demo)",
+      "factors": {
+        "1": 1.3,
+        "2": 1.3,
+        "3": 1.3,
+        "4": 1.3,
+        "10": 1.3
+      },
+      "enabled": true,
+      "complete": false,
+      "basis": "1.3[1.0D + 1.0(L+I) + 1.0SF]; SF is explicitly assumed zero in this partial demo."
+    },
+    {
+      "id": 3,
+      "name": "NSCP Vol II 1997 Group I \u2014 MS18 lane moment (SF=0 partial demo)",
+      "factors": {
+        "1": 1.3,
+        "2": 1.3,
+        "5": 2.171,
+        "6": 2.171,
+        "10": 1.3
+      },
+      "enabled": true,
+      "complete": false,
+      "basis": "1.3[1.0D + 1.67(L+I) + 1.0SF]; lane moment alternative, single point-load placement; SF=0 demo."
+    },
+    {
+      "id": 4,
+      "name": "NSCP Vol II 1997 Group IB \u2014 MS18 lane moment (SF=0 partial demo)",
+      "factors": {
+        "1": 1.3,
+        "2": 1.3,
+        "5": 1.3,
+        "6": 1.3,
+        "10": 1.3
+      },
+      "enabled": true,
+      "complete": false,
+      "basis": "1.3[1.0D + 1.0(L+I) + 1.0SF]; lane moment alternative; SF=0 demo."
+    },
+    {
+      "id": 5,
+      "name": "NSCP Vol II 1997 Group I \u2014 MS18 lane shear (SF=0 partial demo)",
+      "factors": {
+        "1": 1.3,
+        "2": 1.3,
+        "7": 2.171,
+        "8": 2.171,
+        "10": 1.3
+      },
+      "enabled": true,
+      "complete": false,
+      "basis": "1.3[1.0D + 1.67(L+I) + 1.0SF]; lane shear alternative, single point-load placement; SF=0 demo."
+    },
+    {
+      "id": 6,
+      "name": "NSCP Vol II 1997 Group IB \u2014 MS18 lane shear (SF=0 partial demo)",
+      "factors": {
+        "1": 1.3,
+        "2": 1.3,
+        "7": 1.3,
+        "8": 1.3,
+        "10": 1.3
+      },
+      "enabled": true,
+      "complete": false,
+      "basis": "1.3[1.0D + 1.0(L+I) + 1.0SF]; lane shear alternative; SF=0 demo."
+    },
+    {
+      "id": 7,
+      "name": "NSCP Vol II 1997 Group VII \u2014 EQ + SF template (DISABLED)",
+      "factors": {
+        "1": 1.3,
+        "2": 1.3,
+        "10": 1.3,
+        "11": 1.3
+      },
+      "enabled": false,
+      "complete": false,
+      "disabled_reason": "Group VII is not runnable: earthquake and stream-flow actions are unassigned. Establish site-specific seismic and hydraulic criteria before using this combination.",
+      "basis": "1.3[1.0D + 1.0SF + EQ]; formula template only, not runnable."
+    }
+  ],
+  "notes": [
+    "Geometry: 495 nodes / 1,192 members imported from conceptual interpolation; not as-built or survey-verified.",
+    "Material DEMO_STEEL and all DEMO_* sections are synthetic educational properties, not Howrah Bridge specifications.",
+    "Support restraints are provisional software defaults, not verified bearing or foundation conditions.",
+    "Traffic demo reference: NSCP Vol II\u2014Bridges, 2nd Ed. (1997) / AASHTO 16th Ed. (1996) values as reproduced in published bridge notes.",
+    "Group I and Group IB factors use 1.3[1.0D + 1.67(L+I) + 1.0SF] and 1.3[1.0D + 1.0(L+I) + 1.0SF]. SF is assumed zero; combinations are partial demonstrations, not complete bridge combinations.",
+    "Truck and lane loading are alternatives and are not combined with each other. Lane load uses separate moment and shear concentrated-load values.",
+    "Impact is a separate increment using I=min(0.30,15.24/(L+38.1)) and an assumed 457.2 m main span. Actual L depends on the component and effect.",
+    "Braking is a separate one-lane demo: 5% of the unimpacted MS18 lane loading, with an assumed 1.80 m load height; no multi-lane reduction is modeled.",
+    "No site wind, seismic, hydraulic/stream-flow, sidewalk-width, or temperature data are available; those cases are disabled/unassigned.",
+    "This build performs linear first-order analysis only; it does not perform full NSCP bridge member design or capacity checks."
+  ],
+  "demo_loads_version": 2,
+  "load_assumptions": {
+    "reference_code": "NSCP Volume II \u2014 Bridges, 2nd Edition (1997)",
+    "companion_reference": "AASHTO Standard Specifications for Highway Bridges, 16th Edition (1996), cited in published bridge general notes",
+    "method": "Legacy load-factor design reference; not NSCP 2015 Volume I building combinations",
+    "main_span_assumed_m": 457.2,
+    "main_span_start_x_assumed_m": 99.00000000000003,
+    "main_span_end_x_assumed_m": 556.2,
+    "impact_formula": "I = min(0.30, 15.24/(L+38.1))",
+    "impact_factor_demo": 0.030769230769230767,
+    "hs20_ms18_axles_kN": [
+      36.0,
+      144.0,
+      144.0
+    ],
+    "truck_axle_positions_x_m": [
+      319.06,
+      323.33000000000004,
+      327.6
+    ],
+    "front_to_rear_spacing_m": 4.27,
+    "rear_axle_spacing_m": 4.27,
+    "wheel_line_spacing_assumed_m": 1.8,
+    "lane_load_kN_per_m": 9.4,
+    "lane_concentrated_for_moment_kN": 80.0,
+    "lane_concentrated_for_shear_kN": 116.0,
+    "loaded_lane_width_reference_m": 3.0,
+    "wearing_surface_kN_per_m2": 1.1,
+    "modeled_deck_width_assumed_m": 25.0,
+    "braking_fraction": 0.05,
+    "braking_load_height_assumed_m": 1.8,
+    "stream_flow_demo_assumption": "SF=0 only to permit partial Group I/IB teaching combinations; not a complete load combination.",
+    "traffic_distribution": "one centered lane; axle loads shared to two wheel lines and interpolated to adjacent floorbeam stations; no lane-count reduction or moving-load envelope.",
+    "geometry_note": "main span and loaded length are inferred from approximate model geometry/reference dimensions, not as-built survey data."
+  },
+  "demo_defaults_loaded": true,
+  "project_classification": "HYPOTHETICAL RESEARCH / SOFTWARE DEMONSTRATION \u2014 CONCEPTUAL GEOMETRY, SYNTHETIC PROPERTIES AND PROVISIONAL RESTRAINTS",
+  "default_assumption_notice": "DEMO ONLY. Section profiles, material properties, geometry, and support restraints are hypothetical. Traffic actions are legacy MS18/HS20 reference examples mapped to the conceptual grillage using one centered lane, wheel-line spacing and a single static load placement. Wearing surface is applied over the complete modeled deck width. The assumed 457.2 m main span is not verified as-built. SF is set to zero only in partial Group I/IB demonstrations. Wind, seismic, sidewalk, temperature and Group VII EQ/SF combinations remain unassigned/disabled. No results may be used for actual bridge safety, capacity, serviceability, fatigue, construction or code-compliance decisions."
+}
