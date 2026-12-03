@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Sydney Harbour Bridge",
+    "csv_dxf_coordinate_match": true,
+    "dxf_audit_errors": 0,
+    "units": "m",
+    "result": "PASS"
+  },
+  {
+    "name": "Hell Gate Bridge",
+    "csv_dxf_coordinate_match": true,
+    "dxf_audit_errors": 0,
+    "units": "m",
+    "result": "PASS"
+  },
+  {
+    "name": "Bayonne Bridge",
+    "csv_dxf_coordinate_match": true,
+    "dxf_audit_errors": 0,
+    "units": "m",
+    "result": "PASS"
+  },
+  {
+    "name": "Golden Gate Bridge",
+    "csv_dxf_coordinate_match": true,
+    "dxf_audit_errors": 0,
+    "units": "m",
+    "result": "PASS"
+  },
+  {
+    "name": "Akashi Kaikyo Bridge",
+    "csv_dxf_coordinate_match": true,
+    "dxf_audit_errors": 0,
+    "units": "m",
+    "result": "PASS"
+  },
+  {
+    "name": "Brooklyn Bridge",
+    "csv_dxf_coordinate_match": true,
+    "dxf_audit_errors": 0,
+    "units": "m",
+    "result": "PASS"
+  },
+  {
+    "name": "Forth Bridge",
+    "csv_dxf_coordinate_match": true,
+    "dxf_audit_errors": 0,
+    "units": "m",
+    "result": "PASS"
+  },
+  {
+    "name": "Quebec Bridge",
+    "csv_dxf_coordinate_match": true,
+    "dxf_audit_errors": 0,
+    "units": "m",
+    "result": "PASS"
+  },
+  {
+    "name": "Howrah Bridge",
+    "csv_dxf_coordinate_match": true,
+    "dxf_audit_errors": 0,
+    "units": "m",
+    "result": "PASS"
+  },
+  {
+    "name": "Millau Viaduct",
+    "csv_dxf_coordinate_match": true,
+    "dxf_audit_errors": 0,
+    "units": "m",
+    "result": "PASS"
+  },
+  {
+    "name": "Eiffel Tower",
+    "csv_dxf_coordinate_match": true,
+    "dxf_audit_errors": 0,
+    "units": "m",
+    "result": "PASS"
+  },
+  {
+    "name": "Tokyo Tower",
+    "csv_dxf_coordinate_match": true,
+    "dxf_audit_errors": 0,
+    "units": "m",
+    "result": "PASS"
+  }
+]

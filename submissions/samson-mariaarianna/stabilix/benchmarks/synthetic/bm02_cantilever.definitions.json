@@ -1,0 +1,184 @@
+{
+  "format": "bridge-definitions/1",
+  "schema_version": "4.2.0",
+  "frame": "BRIDGE_ZUP",
+  "name": "BM02 Cantilever beam",
+  "description": "Benchmark library BM02 'Cantilever beam' (frozen, independent references) rewritten in bridge axes: coordinates, supports and loads converted; values and sources unchanged.",
+  "materials": [
+    {
+      "id": "B02_STEEL",
+      "E": {
+        "value": 200000000000.0,
+        "unit": "Pa",
+        "provenance": {
+          "basis": "source",
+          "source": "Phase 4.3 specification (user-supplied illustrative inputs)",
+          "reference": "Benchmark 02"
+        },
+        "note": "Illustrative verification input; not a real structure, not a design source, not a bridge property"
+      },
+      "G": {
+        "value": 77000000000.0,
+        "unit": "Pa",
+        "provenance": {
+          "basis": "source",
+          "source": "PLACEHOLDER - supplied by the Phase 4.3 implementation",
+          "reference": "Benchmark 02"
+        },
+        "note": "Required only for Phase 4.2 schema completeness; not used by any reference result of this benchmark; not a physically verified section or material property. Out-of-plane DOFs are restrained at both nodes, so I_weak, J and G cannot deform under the in-plane load."
+      },
+      "density": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "B02_SEC",
+      "A": {
+        "value": 0.01,
+        "unit": "m2",
+        "provenance": {
+          "basis": "source",
+          "source": "Phase 4.3 specification (user-supplied illustrative inputs)",
+          "reference": "Benchmark 02"
+        },
+        "note": "Illustrative verification input; not a real structure, not a design source, not a bridge property"
+      },
+      "I_strong": {
+        "value": 8e-06,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "Phase 4.3 specification (user-supplied illustrative inputs)",
+          "reference": "Benchmark 02"
+        },
+        "note": "Illustrative verification input; not a real structure, not a design source, not a bridge property"
+      },
+      "I_weak": {
+        "value": 5e-06,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "PLACEHOLDER - supplied by the Phase 4.3 implementation",
+          "reference": "Benchmark 02"
+        },
+        "note": "Required only for Phase 4.2 schema completeness; not used by any reference result of this benchmark; not a physically verified section or material property. Out-of-plane DOFs are restrained at both nodes, so I_weak, J and G cannot deform under the in-plane load."
+      },
+      "J": {
+        "value": 1e-05,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "PLACEHOLDER - supplied by the Phase 4.3 implementation",
+          "reference": "Benchmark 02"
+        },
+        "note": "Required only for Phase 4.2 schema completeness; not used by any reference result of this benchmark; not a physically verified section or material property. Out-of-plane DOFs are restrained at both nodes, so I_weak, J and G cannot deform under the in-plane load."
+      }
+    }
+  ],
+  "group_assignments": [
+    {
+      "group": "MEMBERS",
+      "material": "B02_STEEL",
+      "section": "B02_SEC",
+      "beta": {
+        "value": 0.0,
+        "unit": "rad",
+        "provenance": {
+          "basis": "source",
+          "source": "IDEALISATION - Phase 4.3 implementation (corrected in Phase 4.3A)",
+          "reference": "Benchmark 02"
+        },
+        "note": "beta selected under the REV03_YUP local-axis convention so the in-plane bending axis is the intended one; derivation in Benchmark.orientation"
+      },
+      "release_i": [
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected"
+      ],
+      "release_j": [
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected"
+      ],
+      "provenance": {
+        "basis": "source",
+        "source": "workbench_benchmark_library BM02 (Cantilever beam)"
+      }
+    }
+  ],
+  "member_overrides": [],
+  "supports": [
+    {
+      "node": 1,
+      "restraints": [
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained"
+      ],
+      "provenance": {
+        "basis": "source",
+        "source": "workbench_benchmark_library BM02 (Cantilever beam)"
+      },
+      "note": "BM02 supports, reordered to bridge axes"
+    },
+    {
+      "node": 2,
+      "restraints": [
+        "free",
+        "restrained",
+        "free",
+        "restrained",
+        "free",
+        "restrained"
+      ],
+      "provenance": {
+        "basis": "source",
+        "source": "workbench_benchmark_library BM02 (Cantilever beam)"
+      },
+      "note": "BM02 supports, reordered to bridge axes"
+    }
+  ],
+  "load_cases": [
+    {
+      "id": "LC1",
+      "title": "10 kN downward at the tip",
+      "category": "illustrative",
+      "provenance": {
+        "basis": "source",
+        "source": "workbench_benchmark_library BM02 (Cantilever beam)"
+      }
+    }
+  ],
+  "loads": [
+    {
+      "id": "B02_P",
+      "case": "LC1",
+      "kind": "nodal",
+      "direction": "FZ",
+      "target": 2,
+      "value": {
+        "value": -10000.0,
+        "unit": "N",
+        "provenance": {
+          "basis": "source",
+          "source": "Phase 4.3 specification (user-supplied illustrative inputs)",
+          "reference": "Benchmark 02"
+        },
+        "note": "Illustrative verification input; not a real structure, not a design source, not a bridge property"
+      }
+    }
+  ]
+}

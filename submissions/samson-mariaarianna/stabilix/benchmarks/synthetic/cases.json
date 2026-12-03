@@ -1,0 +1,464 @@
+{
+  "description": "Synthetic end-to-end benchmarks for workbench_analysis_runner. NOT Sydney Harbour Bridge data. Library cases reuse frozen benchmark inputs and references; the others use synthetic values chosen for hand calculations.",
+  "cases": [
+    {
+      "id": "BM02_CANTILEVER",
+      "title": "Cantilever beam",
+      "description": "Benchmark library BM02 'Cantilever beam' (frozen, independent references) rewritten in bridge axes: coordinates, supports and loads converted; values and sources unchanged.",
+      "geometry": "bm02_cantilever.geometry.json",
+      "definitions": "bm02_cantilever.definitions.json",
+      "case": "LC1",
+      "gravity": null,
+      "reference": "benchmark library",
+      "equations": [
+        "B02_R1_FY: R1y = P",
+        "B02_R1_FX: R1x = 0",
+        "B02_R1_MZ: M1 = P L",
+        "B02_M_FIXED: M(0) = -P L",
+        "B02_UY_TIP: delta_tip = P L^3 / (3 E I)"
+      ],
+      "expected": [
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "FZ",
+          "value": 10000.0,
+          "abs_tol": 0.001,
+          "rel_tol": 1e-06,
+          "source": "BM02 B02_R1_FY (R1y = P)"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "FX",
+          "value": 0.0,
+          "abs_tol": 0.001,
+          "rel_tol": 1e-06,
+          "source": "BM02 B02_R1_FX (R1x = 0)"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "MY",
+          "value": -30000.0,
+          "abs_tol": 0.001,
+          "rel_tol": 1e-06,
+          "source": "BM02 B02_R1_MZ (M1 = P L)"
+        },
+        {
+          "node": 2,
+          "quantity": "displacement",
+          "component": "UZ",
+          "value": -0.05625,
+          "abs_tol": 1e-09,
+          "rel_tol": 1e-05,
+          "source": "BM02 B02_UY_TIP (delta_tip = P L^3 / (3 E I))"
+        }
+      ]
+    },
+    {
+      "id": "BM05_3D",
+      "title": "Small three-dimensional cantilever member",
+      "description": "Benchmark library BM05 'Small three-dimensional cantilever member' (frozen, independent references) rewritten in bridge axes: coordinates, supports and loads converted; values and sources unchanged.",
+      "geometry": "bm05_3d.geometry.json",
+      "definitions": "bm05_3d.definitions.json",
+      "case": "LC1",
+      "gravity": null,
+      "reference": "benchmark library",
+      "equations": [
+        "B05_R1_FX: R1x = -P",
+        "B05_R1_FY: R1y = 0",
+        "B05_R1_FZ: R1z = 0",
+        "B05_R1_MX: M1x = 0",
+        "B05_R1_MY: M1y = -P L",
+        "B05_R1_MZ: M1z = 0",
+        "B05_N: N = F . x = 0",
+        "B05_T: T = (r x F) . x = 0",
+        "B05_M_BASE: |M| = P L",
+        "B05_UX_TIP: delta_tip = P L^3 / (3 E I_weak)",
+        "B05_UY_TIP: UY = 0",
+        "B05_UZ_TIP: UZ = 0"
+      ],
+      "expected": [
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "FX",
+          "value": -10000.0,
+          "abs_tol": 0.001,
+          "rel_tol": 1e-06,
+          "source": "BM05 B05_R1_FX (R1x = -P)"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "FZ",
+          "value": 0.0,
+          "abs_tol": 0.001,
+          "rel_tol": 1e-06,
+          "source": "BM05 B05_R1_FY (R1y = 0)"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "FY",
+          "value": 0.0,
+          "abs_tol": 0.001,
+          "rel_tol": 1e-06,
+          "source": "BM05 B05_R1_FZ (R1z = 0)"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "MX",
+          "value": 0.0,
+          "abs_tol": 0.001,
+          "rel_tol": 1e-06,
+          "source": "BM05 B05_R1_MX (M1x = 0)"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "MZ",
+          "value": -30000.0,
+          "abs_tol": 0.001,
+          "rel_tol": 1e-06,
+          "source": "BM05 B05_R1_MY (M1y = -P L)"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "MY",
+          "value": 0.0,
+          "abs_tol": 0.001,
+          "rel_tol": 1e-06,
+          "source": "BM05 B05_R1_MZ (M1z = 0)"
+        },
+        {
+          "node": 2,
+          "quantity": "displacement",
+          "component": "UX",
+          "value": 0.08999999999999998,
+          "abs_tol": 1e-09,
+          "rel_tol": 1e-05,
+          "source": "BM05 B05_UX_TIP (delta_tip = P L^3 / (3 E I_weak))"
+        },
+        {
+          "node": 2,
+          "quantity": "displacement",
+          "component": "UZ",
+          "value": 0.0,
+          "abs_tol": 1e-09,
+          "rel_tol": 1e-05,
+          "source": "BM05 B05_UY_TIP (UY = 0)"
+        },
+        {
+          "node": 2,
+          "quantity": "displacement",
+          "component": "UY",
+          "value": 0.0,
+          "abs_tol": 1e-09,
+          "rel_tol": 1e-05,
+          "source": "BM05 B05_UZ_TIP (UZ = 0)"
+        }
+      ]
+    },
+    {
+      "id": "BM07_CANTILEVER",
+      "title": "Cantilever beam (rev03_verification matching inputs)",
+      "description": "Benchmark library BM07 'Cantilever beam (rev03_verification matching inputs)' (frozen, independent references) rewritten in bridge axes: coordinates, supports and loads converted; values and sources unchanged.",
+      "geometry": "bm07_cantilever.geometry.json",
+      "definitions": "bm07_cantilever.definitions.json",
+      "case": "LC1",
+      "gravity": null,
+      "reference": "benchmark library",
+      "equations": [
+        "B07_R1_FY: R_y = P",
+        "B07_R1_FX: R_x = 0",
+        "B07_R1_MZ: M_support = +PL",
+        "B07_UY_TIP: v_tip = -PL^3/(3EI)",
+        "B07_RZ_TIP: theta_tip = -PL^2/(2EI)"
+      ],
+      "expected": [
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "FZ",
+          "value": 10000.0,
+          "abs_tol": 0.001,
+          "rel_tol": 1e-06,
+          "source": "BM07 B07_R1_FY (R_y = P)"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "FX",
+          "value": 0.0,
+          "abs_tol": 0.001,
+          "rel_tol": 1e-06,
+          "source": "BM07 B07_R1_FX (R_x = 0)"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "MY",
+          "value": -60000.0,
+          "abs_tol": 0.001,
+          "rel_tol": 1e-06,
+          "source": "BM07 B07_R1_MZ (M_support = +PL)"
+        },
+        {
+          "node": 2,
+          "quantity": "displacement",
+          "component": "UZ",
+          "value": -0.036,
+          "abs_tol": 1e-09,
+          "rel_tol": 1e-05,
+          "source": "BM07 B07_UY_TIP (v_tip = -PL^3/(3EI))"
+        },
+        {
+          "node": 2,
+          "quantity": "displacement",
+          "component": "RY",
+          "value": 0.009,
+          "abs_tol": 1e-12,
+          "rel_tol": 1e-05,
+          "source": "BM07 B07_RZ_TIP (theta_tip = -PL^2/(2EI))"
+        }
+      ]
+    },
+    {
+      "id": "MULTI_3D",
+      "title": "Synthetic 3D cantilever with loads in several directions",
+      "description": "Synthetic horizontal cantilever along bridge X (L = 4 m), fixed at node 1, with tip loads FX = 50 kN, FY = 10 kN, FZ = -20 kN and MX = 5 kN*m at node 2. beta = 0, so local y is vertical: I_strong carries vertical (Z) bending and I_weak horizontal (Y) bending.",
+      "geometry": "multi_3d.geometry.json",
+      "definitions": "multi_3d.definitions.json",
+      "case": "LC1",
+      "gravity": null,
+      "reference": "hand calculation",
+      "equations": [
+        "UX = FX L/(E A)",
+        "UY = FY L^3/(3 E I_weak)",
+        "UZ = FZ L^3/(3 E I_strong)",
+        "RX = MX L/(G J)",
+        "RY = -FZ L^2/(2 E I_strong)",
+        "RZ = FY L^2/(2 E I_weak)",
+        "R1 = -(FX, FY, FZ, MX) and moments -(r x F) with r = (L, 0, 0)"
+      ],
+      "expected": [
+        {
+          "node": 2,
+          "quantity": "displacement",
+          "component": "UX",
+          "value": 5e-05,
+          "abs_tol": 1e-12,
+          "rel_tol": 1e-09,
+          "source": "closed form (Euler-Bernoulli cantilever, tip loads): FX L / (E A)"
+        },
+        {
+          "node": 2,
+          "quantity": "displacement",
+          "component": "UY",
+          "value": 0.010666666666666666,
+          "abs_tol": 1e-12,
+          "rel_tol": 1e-09,
+          "source": "closed form (Euler-Bernoulli cantilever, tip loads): FY L^3 / (3 E I_weak)"
+        },
+        {
+          "node": 2,
+          "quantity": "displacement",
+          "component": "UZ",
+          "value": -0.007111111111111112,
+          "abs_tol": 1e-12,
+          "rel_tol": 1e-09,
+          "source": "closed form (Euler-Bernoulli cantilever, tip loads): FZ L^3 / (3 E I_strong)"
+        },
+        {
+          "node": 2,
+          "quantity": "displacement",
+          "component": "RX",
+          "value": 0.00125,
+          "abs_tol": 1e-12,
+          "rel_tol": 1e-09,
+          "source": "closed form (Euler-Bernoulli cantilever, tip loads): MX L / (G J)"
+        },
+        {
+          "node": 2,
+          "quantity": "displacement",
+          "component": "RY",
+          "value": 0.002666666666666667,
+          "abs_tol": 1e-12,
+          "rel_tol": 1e-09,
+          "source": "closed form (Euler-Bernoulli cantilever, tip loads): -FZ L^2 / (2 E I_strong)"
+        },
+        {
+          "node": 2,
+          "quantity": "displacement",
+          "component": "RZ",
+          "value": 0.004,
+          "abs_tol": 1e-12,
+          "rel_tol": 1e-09,
+          "source": "closed form (Euler-Bernoulli cantilever, tip loads): FY L^2 / (2 E I_weak)"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "FX",
+          "value": -50000.0,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09,
+          "source": "equilibrium: -FX"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "FY",
+          "value": -10000.0,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09,
+          "source": "equilibrium: -FY"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "FZ",
+          "value": 20000.0,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09,
+          "source": "equilibrium: -FZ"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "MX",
+          "value": -5000.0,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09,
+          "source": "equilibrium: -MX"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "MY",
+          "value": -80000.0,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09,
+          "source": "equilibrium: -(r x F)_Y = L FZ"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "MZ",
+          "value": -40000.0,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09,
+          "source": "equilibrium: -(r x F)_Z = -L FY"
+        }
+      ]
+    },
+    {
+      "id": "SELF_WEIGHT",
+      "title": "Synthetic cantilever under self-weight",
+      "description": "Synthetic horizontal cantilever along bridge X (L = 6 m, two 3 m elements), fixed at node 1, loaded only by self-weight (density 7850 kg/m3, A = 0.01 m2, g = 9.81 m/s2), converted to two-node lumped nodal loads along bridge -Z.",
+      "geometry": "self_weight.geometry.json",
+      "definitions": "self_weight.definitions.json",
+      "case": "SW",
+      "gravity": {
+        "value": 9.81,
+        "unit": "m/s2",
+        "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data (benchmark g)"
+      },
+      "reference": "hand calculation",
+      "equations": [
+        "w = rho A g; W = w L",
+        "lumped loads: node 1 w L/4, node 2 w L/2, node 3 w L/4 (downward)",
+        "R1_FZ = W; R1_MY = -w L^2/2",
+        "UZ_tip = -[P2 L^3/(3EI) + P1 a^2 (3L - a)/(6EI)], P1 = w L/2 at a = L/2, P2 = w L/4 at L",
+        "for comparison only, the exact uniform-load tip deflection w L^4/(8EI) = 0.0311884 m (lumping error is expected and not tested)"
+      ],
+      "expected": [
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "FZ",
+          "value": 4620.51,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09,
+          "source": "equilibrium: rho A g L"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "MY",
+          "value": -13861.53,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09,
+          "source": "equilibrium: -w L^2 / 2 (exact also for lumping)"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "FX",
+          "value": 0.0,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09,
+          "source": "no horizontal load"
+        },
+        {
+          "node": 1,
+          "quantity": "reaction",
+          "component": "FY",
+          "value": 0.0,
+          "abs_tol": 1e-06,
+          "rel_tol": 1e-09,
+          "source": "no transverse load"
+        },
+        {
+          "node": 3,
+          "quantity": "displacement",
+          "component": "UZ",
+          "value": -0.033787479375,
+          "abs_tol": 1e-12,
+          "rel_tol": 1e-09,
+          "source": "point loads w L/2 at L/2 and w L/4 at L: P2 L^3/(3EI) + P1 a^2 (3L - a)/(6EI)"
+        },
+        {
+          "node": 3,
+          "quantity": "displacement",
+          "component": "RY",
+          "value": 0.007797110624999999,
+          "abs_tol": 1e-12,
+          "rel_tol": 1e-09,
+          "source": "P2 L^2/(2EI) + P1 a^2/(2EI)"
+        },
+        {
+          "node": 3,
+          "quantity": "displacement",
+          "component": "UY",
+          "value": 0.0,
+          "abs_tol": 1e-12,
+          "rel_tol": 1e-09,
+          "source": "no transverse load"
+        }
+      ]
+    },
+    {
+      "id": "ROUND_TRIP",
+      "title": "Synthetic space frame: coordinate-conversion round trip",
+      "description": "Synthetic space frame: member 1 inclined in the bridge XZ plane, member 2 horizontal along bridge Y (beta = 30 deg), member 3 vertical. Node 1 fixed; node 4 restrains UX, UY, UZ and RY (bridge axes). Loads in several directions at nodes 2 and 3. The pipeline result is compared with a direct Stage 4 run on solver-frame inputs written out by hand.",
+      "geometry": "round_trip.geometry.json",
+      "definitions": "round_trip.definitions.json",
+      "case": "LC1",
+      "gravity": null,
+      "reference": "direct solver run",
+      "equations": [
+        "direct reference: frame_solver_model.from_definitions + frame_solver_solve.solve_static on the hand-written solver-frame nodes, supports and loads below",
+        "solver nodes {1: (0.0, 0.0, 0.0), 2: (4.0, 3.0, 0.0), 3: (4.0, 3.0, -3.0), 4: (4.0, 0.0, -3.0)}",
+        "solver support at node 4 (True, True, True, False, False, True)",
+        "solver loads ((2, 'FX', 5.0), (2, 'FZ', 3.0), (2, 'FY', -8.0), (2, 'MY', 2.0), (3, 'FZ', -4.0), (3, 'MX', 1.5))",
+        "bridge = (UX, -UZs, UYs, RX, -RZs, RYs) applied by hand to the direct results"
+      ],
+      "expected": []
+    }
+  ]
+}

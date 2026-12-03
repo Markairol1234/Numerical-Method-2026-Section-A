@@ -1,0 +1,13 @@
+name,folder,nodes,members,status
+Sydney Harbour Bridge,sydney_harbour_bridge,319,852,PASS
+Hell Gate Bridge,hell_gate_bridge,297,792,PASS
+Bayonne Bridge,bayonne_bridge,447,1234,PASS
+Golden Gate Bridge,golden_gate_bridge,800,1794,PASS
+Akashi Kaikyo Bridge,akashi_kaikyo_bridge,1568,2906,PASS
+Brooklyn Bridge,brooklyn_bridge,616,1377,PASS
+Forth Bridge,forth_bridge,861,2008,PASS
+Quebec Bridge,quebec_bridge,645,1617,PASS
+Howrah Bridge,howrah_bridge,495,1192,PASS
+Millau Viaduct,millau_viaduct,1009,2046,PASS
+Eiffel Tower,eiffel_tower,496,1653,PASS
+Tokyo Tower,tokyo_tower,505,1941,PASS

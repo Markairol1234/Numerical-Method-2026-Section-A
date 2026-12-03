@@ -1,0 +1,271 @@
+case,scenario,quantity,category,reference,solver,absolute_error,relative_percent,absolute_tolerance,relative_tolerance,limit,status
+Simply supported beam,Midspan point,I support FX,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,I support FY,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,I support FZ,reaction_N,6000.0,5999.999999999978,2.1827872842550278e-11,3.637978807091713e-13,0.0001,1e-06,0.0061,PASS
+Simply supported beam,Midspan point,I support MX,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,I support MY,reaction_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,I support MZ,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,J support FX,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,J support FY,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,J support FZ,reaction_N,6000.0,6000.000000000015,1.4551915228366852e-11,2.4253192047278086e-13,0.0001,1e-06,0.0061,PASS
+Simply supported beam,Midspan point,J support MX,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,J support MY,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,J support MZ,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,UZ at x=0 m,deflection_m,-0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Simply supported beam,Midspan point,UZ at x=1.5 m,deflection_m,-0.0023203124999999995,-0.002320312499999997,2.6020852139652106e-18,1.1214373986112696e-13,1e-08,1e-06,1.2320312499999999e-08,PASS
+Simply supported beam,Midspan point,Peak UZ at x=3 m,deflection_m,-0.003374999999999999,-0.003374999999999995,3.903127820947816e-18,1.1564823173178717e-13,1e-08,1e-06,1.3374999999999999e-08,PASS
+Simply supported beam,Midspan point,UZ at x=6 m,deflection_m,-0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Simply supported beam,Midspan point,I restrained UX,translation_m,0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Simply supported beam,Midspan point,Peak axial,internal_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,Peak shear VZ,internal_N,6000.0,6000.000000000015,1.4551915228366852e-11,2.4253192047278086e-13,0.0001,1e-06,0.0061,PASS
+Simply supported beam,Midspan point,Peak bending MY,internal_Nm,18000.0,18000.0,0.0,0.0,0.0001,1e-06,0.018099999999999998,PASS
+Simply supported beam,Midspan point,Peak torsion,internal_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,VZ at x=1.5 m (left limit),internal_N,-6000.0,-5999.999999999993,7.275957614183426e-12,1.2126596023639043e-13,0.0001,1e-06,0.0061,PASS
+Simply supported beam,Midspan point,MY at x=1.5 m (left limit),internal_Nm,-9000.0,-8999.999999999993,7.275957614183426e-12,8.084397349092696e-14,0.0001,1e-06,0.009099999999999999,PASS
+Simply supported beam,Midspan point,VZ at x=3 m (left limit),internal_N,-6000.0,-6000.0,0.0,0.0,0.0001,1e-06,0.0061,PASS
+Simply supported beam,Midspan point,MY at x=3 m (left limit),internal_Nm,-18000.0,-18000.0,0.0,0.0,0.0001,1e-06,0.018099999999999998,PASS
+Simply supported beam,Midspan point,ΣFX about global origin,equilibrium_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,ΣFY about global origin,equilibrium_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,ΣFZ about global origin,equilibrium_N,0.0,-7.275957614183426e-12,7.275957614183426e-12,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,ΣMX about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,ΣMY about global origin,equilibrium_Nm,0.0,-8.731149137020111e-11,8.731149137020111e-11,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Midspan point,ΣMZ about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,I support FX,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,I support FY,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,I support FZ,reaction_N,9000.0,8999.99999999997,2.9103830456733704e-11,3.2337589396370783e-13,0.0001,1e-06,0.009099999999999999,PASS
+Simply supported beam,Uniform span,I support MX,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,I support MY,reaction_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,I support MZ,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,J support FX,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,J support FY,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,J support FZ,reaction_N,9000.0,9000.0,0.0,0.0,0.0001,1e-06,0.009099999999999999,PASS
+Simply supported beam,Uniform span,J support MX,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,J support MY,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,J support MZ,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,UZ at x=0 m,deflection_m,-0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Simply supported beam,Uniform span,UZ at x=1.5 m,deflection_m,-0.0022543945312499996,-0.0022543945312499965,3.0357660829594124e-18,1.346599293459146e-13,1e-08,1e-06,1.225439453125e-08,PASS
+Simply supported beam,Uniform span,Peak UZ at x=3 m,deflection_m,-0.0031640624999999993,-0.0031640624999999954,3.903127820947816e-18,1.2335811384723964e-13,1e-08,1e-06,1.31640625e-08,PASS
+Simply supported beam,Uniform span,UZ at x=6 m,deflection_m,-0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Simply supported beam,Uniform span,I restrained UX,translation_m,0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Simply supported beam,Uniform span,Peak axial,internal_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,Peak shear VZ,internal_N,9000.0,9000.0,0.0,0.0,0.0001,1e-06,0.009099999999999999,PASS
+Simply supported beam,Uniform span,Peak bending MY,internal_Nm,13500.0,13499.999999999993,7.275957614183426e-12,5.389598232728464e-14,0.0001,1e-06,0.0136,PASS
+Simply supported beam,Uniform span,Peak torsion,internal_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,VZ at x=1.5 m (left limit),internal_N,-4500.0,-4499.999999999978,2.1827872842550278e-11,4.850638409455617e-13,0.0001,1e-06,0.0046,PASS
+Simply supported beam,Uniform span,MY at x=1.5 m (left limit),internal_Nm,-10125.0,-10124.999999999982,1.8189894035458565e-11,1.796532744242821e-13,0.0001,1e-06,0.010225,PASS
+Simply supported beam,Uniform span,VZ at x=3 m (left limit),internal_N,0.0,-1.4551915228366852e-11,1.4551915228366852e-11,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,MY at x=3 m (left limit),internal_Nm,-13500.0,-13499.999999999993,7.275957614183426e-12,5.389598232728464e-14,0.0001,1e-06,0.0136,PASS
+Simply supported beam,Uniform span,ΣFX about global origin,equilibrium_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,ΣFY about global origin,equilibrium_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,ΣFZ about global origin,equilibrium_N,0.0,-2.9103830456733704e-11,2.9103830456733704e-11,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,ΣMX about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,ΣMY about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Uniform span,ΣMZ about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,I support FX,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,I support FY,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,I support FZ,reaction_N,7800.000000000001,7800.000000001484,1.483385858591646e-09,1.9017767417841613e-11,0.0001,1e-06,0.0079,PASS
+Simply supported beam,Eccentric point,I support MX,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,I support MY,reaction_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,I support MZ,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,J support FX,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,J support FY,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,J support FZ,reaction_N,4199.999999999999,4200.000000001601,1.6016201698221266e-09,3.81338135671935e-11,0.0001,1e-06,0.004299999999999999,PASS
+Simply supported beam,Eccentric point,J support MX,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,J support MY,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,J support MZ,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,UZ at x=0 m,deflection_m,-0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Simply supported beam,Eccentric point,UZ at x=1.5 m,deflection_m,-0.0022595625,-0.0022595625000005953,5.95443833129039e-16,2.6352173623391213e-11,1e-08,1e-06,1.22595625e-08,PASS
+Simply supported beam,Eccentric point,Peak UZ at x=2.755 m,deflection_m,-0.0029898583257875694,-0.0029898583257884346,8.651933336434325e-16,2.893760303560634e-11,1e-08,1e-06,1.298985832578757e-08,PASS
+Simply supported beam,Eccentric point,UZ at x=3 m,deflection_m,-0.0029649374999999993,-0.0029649375000008753,8.760353553682876e-16,2.954650326923545e-11,1e-08,1e-06,1.2964937499999999e-08,PASS
+Simply supported beam,Eccentric point,UZ at x=6 m,deflection_m,-0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Simply supported beam,Eccentric point,I restrained UX,translation_m,0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Simply supported beam,Eccentric point,Peak axial,internal_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,Peak shear VZ,internal_N,7800.000000000001,7800.000000001529,1.5279510989785194e-09,1.958911665357076e-11,0.0001,1e-06,0.0079,PASS
+Simply supported beam,Eccentric point,Peak bending MY,internal_Nm,16380.0,16380.000000003163,3.1632225727662444e-09,1.931149311823104e-11,0.0001,1e-06,0.016479999999999998,PASS
+Simply supported beam,Eccentric point,Peak torsion,internal_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,VZ at x=1.5 m (left limit),internal_N,-7800.000000000001,-7800.000000001492,1.4906618162058294e-09,1.911104892571576e-11,0.0001,1e-06,0.0079,PASS
+Simply supported beam,Eccentric point,MY at x=1.5 m (left limit),internal_Nm,-11700.000000000002,-11700.000000002234,2.231899998150766e-09,1.9076068360262953e-11,0.0001,1e-06,0.011800000000000001,PASS
+Simply supported beam,Eccentric point,VZ at x=3 m (left limit),internal_N,4199.999999999999,4200.0,9.094947017729282e-13,2.1654635756498296e-14,0.0001,1e-06,0.004299999999999999,PASS
+Simply supported beam,Eccentric point,MY at x=3 m (left limit),internal_Nm,-12600.0,-12600.000000004211,4.210960469208658e-09,3.34203211841957e-11,0.0001,1e-06,0.0127,PASS
+Simply supported beam,Eccentric point,ΣFX about global origin,equilibrium_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,ΣFY about global origin,equilibrium_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,ΣFZ about global origin,equilibrium_N,0.0,3.0850060284137726e-09,3.0850060284137726e-09,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,ΣMX about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,ΣMY about global origin,equilibrium_Nm,0.0,-9.607902029529214e-09,9.607902029529214e-09,,0.0001,1e-06,0.0001,PASS
+Simply supported beam,Eccentric point,ΣMZ about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip force,I support FX,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip force,I support FY,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip force,I support FZ,reaction_N,12000.0,12000.000000000058,5.820766091346741e-11,4.850638409455617e-13,0.0001,1e-06,0.0121,PASS
+Cantilever beam,Tip force,I support MX,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip force,I support MY,reaction_Nm,-72000.0,-71999.99999999997,2.9103830456733704e-11,4.042198674546348e-14,0.0001,1e-06,0.0721,PASS
+Cantilever beam,Tip force,I support MZ,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip force,UZ at x=0 m,deflection_m,-0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Cantilever beam,Tip force,UZ at x=1.5 m,deflection_m,-0.004640624999999999,-0.0046406249999999954,3.469446951953614e-18,7.47624932407513e-14,1e-08,1e-06,1.4640624999999998e-08,PASS
+Cantilever beam,Tip force,UZ at x=3 m,deflection_m,-0.016874999999999998,-0.016874999999999973,2.42861286636753e-17,1.4391779948844624e-13,1e-08,1e-06,2.6874999999999997e-08,PASS
+Cantilever beam,Tip force,Peak UZ at x=6 m,deflection_m,-0.05399999999999999,-0.05399999999999986,1.3183898417423734e-16,2.4414626698932844e-13,1e-08,1e-06,6.399999999999999e-08,PASS
+Cantilever beam,Tip force,I restrained UX,translation_m,0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Cantilever beam,Tip force,Tip global RY,rotation_rad,0.013499999999999998,0.013499999999999956,4.163336342344337e-17,3.083952846180991e-13,1e-08,1e-06,2.35e-08,PASS
+Cantilever beam,Tip force,Peak axial,internal_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip force,Peak shear VZ,internal_N,12000.0,12000.000000000058,5.820766091346741e-11,4.850638409455617e-13,0.0001,1e-06,0.0121,PASS
+Cantilever beam,Tip force,Peak bending MY,internal_Nm,72000.0,71999.99999999997,2.9103830456733704e-11,4.042198674546348e-14,0.0001,1e-06,0.0721,PASS
+Cantilever beam,Tip force,Peak torsion,internal_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip force,VZ at x=1.5 m (left limit),internal_N,-12000.0,-12000.000000000058,5.820766091346741e-11,4.850638409455617e-13,0.0001,1e-06,0.0121,PASS
+Cantilever beam,Tip force,MY at x=1.5 m (left limit),internal_Nm,54000.0,53999.99999999988,1.1641532182693481e-10,2.1558392930913855e-13,0.0001,1e-06,0.0541,PASS
+Cantilever beam,Tip force,VZ at x=3 m (left limit),internal_N,-12000.0,-12000.0,0.0,0.0,0.0001,1e-06,0.0121,PASS
+Cantilever beam,Tip force,MY at x=3 m (left limit),internal_Nm,36000.0,35999.99999999988,1.1641532182693481e-10,3.2337589396370783e-13,0.0001,1e-06,0.0361,PASS
+Cantilever beam,Tip force,ΣFX about global origin,equilibrium_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip force,ΣFY about global origin,equilibrium_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip force,ΣFZ about global origin,equilibrium_N,0.0,5.820766091346741e-11,5.820766091346741e-11,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip force,ΣMX about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip force,ΣMY about global origin,equilibrium_Nm,0.0,2.9103830456733704e-11,2.9103830456733704e-11,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip force,ΣMZ about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Uniform cantilever,I support FX,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Uniform cantilever,I support FY,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Uniform cantilever,I support FZ,reaction_N,18000.0,18000.00000000006,5.820766091346741e-11,3.2337589396370783e-13,0.0001,1e-06,0.018099999999999998,PASS
+Cantilever beam,Uniform cantilever,I support MX,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Uniform cantilever,I support MY,reaction_Nm,-54000.0,-54000.00000000003,2.9103830456733704e-11,5.389598232728464e-14,0.0001,1e-06,0.0541,PASS
+Cantilever beam,Uniform cantilever,I support MZ,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Uniform cantilever,UZ at x=0 m,deflection_m,-0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Cantilever beam,Uniform cantilever,UZ at x=1.5 m,deflection_m,-0.0032036132812499995,-0.0032036132812499987,8.673617379884035e-19,2.707448314891405e-14,1e-08,1e-06,1.320361328125e-08,PASS
+Cantilever beam,Uniform cantilever,UZ at x=3 m,deflection_m,-0.010757812499999998,-0.01075781249999999,8.673617379884035e-18,8.062621820081022e-14,1e-08,1e-06,2.0757812499999998e-08,PASS
+Cantilever beam,Uniform cantilever,Peak UZ at x=6 m,deflection_m,-0.030374999999999996,-0.03037499999999994,5.551115123125783e-17,1.8275276125516983e-13,1e-08,1e-06,4.037499999999999e-08,PASS
+Cantilever beam,Uniform cantilever,I restrained UX,translation_m,0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Cantilever beam,Uniform cantilever,Tip global RY,rotation_rad,0.006749999999999999,0.00674999999999998,1.9081958235744878e-17,2.826956775665908e-13,1e-08,1e-06,1.6749999999999998e-08,PASS
+Cantilever beam,Uniform cantilever,Peak axial,internal_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Uniform cantilever,Peak shear VZ,internal_N,18000.0,18000.00000000006,5.820766091346741e-11,3.2337589396370783e-13,0.0001,1e-06,0.018099999999999998,PASS
+Cantilever beam,Uniform cantilever,Peak bending MY,internal_Nm,54000.0,54000.00000000003,2.9103830456733704e-11,5.389598232728464e-14,0.0001,1e-06,0.0541,PASS
+Cantilever beam,Uniform cantilever,Peak torsion,internal_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Uniform cantilever,VZ at x=1.5 m (left limit),internal_N,-13500.0,-13500.000000000058,5.820766091346741e-11,4.311678586182771e-13,0.0001,1e-06,0.0136,PASS
+Cantilever beam,Uniform cantilever,MY at x=1.5 m (left limit),internal_Nm,30375.0,30374.99999999994,5.820766091346741e-11,1.9163015938590093e-13,0.0001,1e-06,0.030475,PASS
+Cantilever beam,Uniform cantilever,VZ at x=3 m (left limit),internal_N,-9000.0,-9000.0,0.0,0.0,0.0001,1e-06,0.009099999999999999,PASS
+Cantilever beam,Uniform cantilever,MY at x=3 m (left limit),internal_Nm,13500.0,13499.999999999942,5.820766091346741e-11,4.311678586182771e-13,0.0001,1e-06,0.0136,PASS
+Cantilever beam,Uniform cantilever,ΣFX about global origin,equilibrium_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Uniform cantilever,ΣFY about global origin,equilibrium_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Uniform cantilever,ΣFZ about global origin,equilibrium_N,0.0,5.820766091346741e-11,5.820766091346741e-11,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Uniform cantilever,ΣMX about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Uniform cantilever,ΣMY about global origin,equilibrium_Nm,0.0,-2.9103830456733704e-11,2.9103830456733704e-11,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Uniform cantilever,ΣMZ about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,I support FX,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,I support FY,reaction_N,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,I support FZ,reaction_N,0.0,2.1827872842550278e-11,2.1827872842550278e-11,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,I support MX,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,I support MY,reaction_Nm,-12000.0,-11999.999999999975,2.546585164964199e-11,2.1221543041368326e-13,0.0001,1e-06,0.0121,PASS
+Cantilever beam,Tip moment,I support MZ,reaction_Nm,0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,UZ at x=0 m,deflection_m,-0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Cantilever beam,Tip moment,UZ at x=1.5 m,deflection_m,-0.0008437499999999999,-0.0008437499999999973,2.6020852139652106e-18,3.083952846180991e-13,1e-08,1e-06,1.084375e-08,PASS
+Cantilever beam,Tip moment,UZ at x=3 m,deflection_m,-0.0033749999999999995,-0.0033749999999999883,1.1275702593849246e-17,3.3409489166960733e-13,1e-08,1e-06,1.3374999999999999e-08,PASS
+Cantilever beam,Tip moment,Peak UZ at x=6 m,deflection_m,-0.013499999999999998,-0.013499999999999951,4.683753385137379e-17,3.4694469519536147e-13,1e-08,1e-06,2.35e-08,PASS
+Cantilever beam,Tip moment,I restrained UX,translation_m,0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Cantilever beam,Tip moment,Tip global RY,rotation_rad,0.0045,0.004499999999999986,1.3877787807814457e-17,3.0839528461809904e-13,1e-08,1e-06,1.45e-08,PASS
+Cantilever beam,Tip moment,Peak axial,internal_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,Peak shear VZ,internal_N,0.0,5.820766091346741e-11,5.820766091346741e-11,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,Peak bending MY,internal_Nm,12000.0,12000.0,0.0,0.0,0.0001,1e-06,0.0121,PASS
+Cantilever beam,Tip moment,Peak torsion,internal_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,VZ at x=1.5 m (left limit),internal_N,0.0,-2.1827872842550278e-11,2.1827872842550278e-11,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,MY at x=1.5 m (left limit),internal_Nm,12000.0,11999.999999999942,5.820766091346741e-11,4.850638409455617e-13,0.0001,1e-06,0.0121,PASS
+Cantilever beam,Tip moment,VZ at x=3 m (left limit),internal_N,0.0,-2.9103830456733704e-11,2.9103830456733704e-11,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,MY at x=3 m (left limit),internal_Nm,12000.0,11999.999999999913,8.731149137020111e-11,7.275957614183426e-13,0.0001,1e-06,0.0121,PASS
+Cantilever beam,Tip moment,ΣFX about global origin,equilibrium_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,ΣFY about global origin,equilibrium_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,ΣFZ about global origin,equilibrium_N,0.0,2.1827872842550278e-11,2.1827872842550278e-11,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,ΣMX about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,ΣMY about global origin,equilibrium_Nm,0.0,2.546585164964199e-11,2.546585164964199e-11,,0.0001,1e-06,0.0001,PASS
+Cantilever beam,Tip moment,ΣMZ about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Joint 1 UX,translation_m,0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Portal frame,Symmetric gravity,Joint 1 UZ,translation_m,0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Portal frame,Symmetric gravity,Joint 1 −RY,rotation_rad,0.0,-0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Portal frame,Symmetric gravity,Support 1 FX,reaction_N,0.0,1.58785193205366e-14,1.58785193205366e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Support 1 FY,reaction_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Support 1 FZ,reaction_N,14000.000000000002,13999.999999999996,5.4569682106375694e-12,3.897834436169692e-14,0.0001,1e-06,0.014100000000000001,PASS
+Portal frame,Symmetric gravity,Support 1 MX,reaction_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Support 1 MY,reaction_Nm,-0.0,2.8192967149908254e-14,2.8192967149908254e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Support 1 MZ,reaction_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Joint 2 UX,translation_m,0.0,-3.1651643946510122e-21,3.1651643946510122e-21,,1e-08,1e-06,1e-08,PASS
+Portal frame,Symmetric gravity,Joint 2 UZ,translation_m,-1.866666666666667e-05,-1.8666666666666665e-05,3.3881317890172014e-21,1.8150706012592147e-14,1e-08,1e-06,1.0018666666666668e-08,PASS
+Portal frame,Symmetric gravity,Joint 2 −RY,rotation_rad,0.0,-2.2320446371802162e-21,2.2320446371802162e-21,,1e-08,1e-06,1e-08,PASS
+Portal frame,Symmetric gravity,Joint 3 UX,translation_m,0.0,-3.3202521300343666e-21,3.3202521300343666e-21,,1e-08,1e-06,1e-08,PASS
+Portal frame,Symmetric gravity,Joint 3 UZ,translation_m,-1.866666666666667e-05,-1.8666666666666665e-05,3.3881317890172014e-21,1.8150706012592147e-14,1e-08,1e-06,1.0018666666666668e-08,PASS
+Portal frame,Symmetric gravity,Joint 3 −RY,rotation_rad,3.569426394171211e-22,-4.6359941537270095e-22,8.20542054789822e-22,,1e-08,1e-06,1e-08,PASS
+Portal frame,Symmetric gravity,Joint 4 UX,translation_m,0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Portal frame,Symmetric gravity,Joint 4 UZ,translation_m,0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Portal frame,Symmetric gravity,Joint 4 −RY,rotation_rad,0.0,-0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Portal frame,Symmetric gravity,Support 4 FX,reaction_N,-2.1416558365027265e-15,1.8257949350240862e-14,2.039960518674359e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Support 4 FY,reaction_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Support 4 FZ,reaction_N,14000.000000000002,14000.000000000002,0.0,0.0,0.0001,1e-06,0.014100000000000001,PASS
+Portal frame,Symmetric gravity,Support 4 MX,reaction_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Support 4 MY,reaction_Nm,-2.855541115336969e-15,2.9613237226576084e-14,3.246877834191305e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Support 4 MZ,reaction_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Mean top sway UX,translation_m,0.0,-3.2427082623426892e-21,3.2427082623426892e-21,,1e-08,1e-06,1e-08,PASS
+Portal frame,Symmetric gravity,Frame member 1 end I axial,internal_N,14000.000000000002,13999.999999999996,5.4569682106375694e-12,3.897834436169692e-14,0.0001,1e-06,0.014100000000000001,PASS
+Portal frame,Symmetric gravity,Frame member 1 end I shear,internal_N,0.0,-1.58785193205366e-14,1.58785193205366e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Frame member 1 end I global MY,internal_Nm,-0.0,2.8192967149908254e-14,2.8192967149908254e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Frame member 1 end J axial,internal_N,-14000.000000000002,-14000.0,1.8189894035458565e-12,1.2992781453898973e-14,0.0001,1e-06,0.014100000000000001,PASS
+Portal frame,Symmetric gravity,Frame member 1 end J shear,internal_N,0.0,7.825427911236617e-14,7.825427911236617e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Frame member 1 end J global MY,internal_Nm,-0.0,8.796541825837659e-14,8.796541825837659e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Frame member 2 end I axial,internal_N,0.0,7.825427911236642e-14,7.825427911236642e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Frame member 2 end I shear,internal_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Frame member 2 end I global MY,internal_Nm,-0.0,1.1368683772161603e-13,1.1368683772161603e-13,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Frame member 2 end J axial,internal_N,0.0,6.873144562023282e-14,6.873144562023282e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Frame member 2 end J shear,internal_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Frame member 2 end J global MY,internal_Nm,-0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Frame member 3 end I axial,internal_N,14000.000000000002,13999.999999999993,9.094947017729282e-12,6.496390726949487e-14,0.0001,1e-06,0.014100000000000001,PASS
+Portal frame,Symmetric gravity,Frame member 3 end I shear,internal_N,2.1416558365027265e-15,-6.873144562023333e-14,7.087310145673606e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Frame member 3 end I global MY,internal_Nm,-5.711082230673938e-15,4.584551526009843e-14,5.1556597490772366e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Frame member 3 end J axial,internal_N,-14000.000000000002,-14000.000000000002,0.0,0.0,0.0001,1e-06,0.014100000000000001,PASS
+Portal frame,Symmetric gravity,Frame member 3 end J shear,internal_N,-2.1416558365027265e-15,1.8257949350240862e-14,2.039960518674359e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,Frame member 3 end J global MY,internal_Nm,-2.855541115336969e-15,2.9613237226576084e-14,3.246877834191305e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,ΣFX about global origin,equilibrium_N,0.0,3.4136468670777464e-14,3.4136468670777464e-14,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,ΣFY about global origin,equilibrium_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,ΣFZ about global origin,equilibrium_N,0.0,-1.8189894035458565e-12,1.8189894035458565e-12,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,ΣMX about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,ΣMY about global origin,equilibrium_Nm,0.0,-1.4551915228366852e-11,1.4551915228366852e-11,,0.0001,1e-06,0.0001,PASS
+Portal frame,Symmetric gravity,ΣMZ about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Asymmetric gravity and sway,Joint 1 UX,translation_m,0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Portal frame,Asymmetric gravity and sway,Joint 1 UZ,translation_m,0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Portal frame,Asymmetric gravity and sway,Joint 1 −RY,rotation_rad,0.0,-0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Portal frame,Asymmetric gravity and sway,Support 1 FX,reaction_N,-3003.932338805328,-3003.932338805309,1.9099388737231493e-11,6.358128806864994e-13,0.0001,1e-06,0.0031039323388053278,PASS
+Portal frame,Asymmetric gravity and sway,Support 1 FY,reaction_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Asymmetric gravity and sway,Support 1 FZ,reaction_N,12399.573535509086,12399.573535509078,7.275957614183426e-12,5.867909564266073e-14,0.0001,1e-06,0.012499573535509085,PASS
+Portal frame,Asymmetric gravity and sway,Support 1 MX,reaction_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Asymmetric gravity and sway,Support 1 MY,reaction_Nm,-7209.955860256781,-7209.955860256763,1.8189894035458565e-11,2.522885630372047e-13,0.0001,1e-06,0.0073099558602567815,PASS
+Portal frame,Asymmetric gravity and sway,Support 1 MZ,reaction_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Asymmetric gravity and sway,Joint 2 UX,translation_m,0.001602356370924838,0.001602356370924838,0.0,0.0,1e-08,1e-06,1.1602356370924838e-08,PASS
+Portal frame,Asymmetric gravity and sway,Joint 2 UZ,translation_m,-1.6532764714012115e-05,-1.6532764714012105e-05,1.0164395367051604e-20,6.148031223378453e-14,1e-08,1e-06,1.0016532764714012e-08,PASS
+Portal frame,Asymmetric gravity and sway,Joint 2 −RY,rotation_rad,-0.00030052279566153097,-0.00030052279566153184,8.673617379884035e-19,2.886176191989392e-13,1e-08,1e-06,1.0300522795661531e-08,PASS
+Portal frame,Asymmetric gravity and sway,Joint 3 UX,translation_m,0.0015963642356024486,0.0015963642356024486,0.0,0.0,1e-08,1e-06,1.159636423560245e-08,PASS
+Portal frame,Asymmetric gravity and sway,Joint 3 UZ,translation_m,-1.4133901952654555e-05,-1.4133901952654562e-05,6.776263578034403e-21,4.794333228526267e-14,1e-08,1e-06,1.0014133901952655e-08,PASS
+Portal frame,Asymmetric gravity and sway,Joint 3 −RY,rotation_rad,-0.00029883750760210904,-0.0002988375076021091,5.421010862427522e-20,1.8140329525319812e-14,1e-08,1e-06,1.0298837507602109e-08,PASS
+Portal frame,Asymmetric gravity and sway,Joint 4 UX,translation_m,0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Portal frame,Asymmetric gravity and sway,Joint 4 UZ,translation_m,0.0,0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Portal frame,Asymmetric gravity and sway,Joint 4 −RY,rotation_rad,0.0,-0.0,0.0,,1e-08,1e-06,1e-08,PASS
+Portal frame,Asymmetric gravity and sway,Support 4 FX,reaction_N,-2996.067661194692,-2996.0676611946765,1.546140993013978e-11,5.160567676891013e-13,0.0001,1e-06,0.0030960676611946915,PASS
+Portal frame,Asymmetric gravity and sway,Support 4 FY,reaction_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Asymmetric gravity and sway,Support 4 FZ,reaction_N,10600.426464490916,10600.426464490924,7.275957614183426e-12,6.863834807548804e-14,0.0001,1e-06,0.010700426464490915,PASS
+Portal frame,Asymmetric gravity and sway,Support 4 MX,reaction_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Asymmetric gravity and sway,Support 4 MY,reaction_Nm,-7187.485352797819,-7187.485352797808,1.0913936421275139e-11,1.5184638139160521e-13,0.0001,1e-06,0.007287485352797819,PASS
+Portal frame,Asymmetric gravity and sway,Support 4 MZ,reaction_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Asymmetric gravity and sway,Mean top sway UX,translation_m,0.0015993603032636433,0.0015993603032636433,0.0,0.0,1e-08,1e-06,1.1599360303263644e-08,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 1 end I axial,internal_N,12399.573535509086,12399.573535509078,7.275957614183426e-12,5.867909564266073e-14,0.0001,1e-06,0.012499573535509085,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 1 end I shear,internal_N,3003.932338805328,3003.932338805309,1.9099388737231493e-11,6.358128806864994e-13,0.0001,1e-06,0.0031039323388053278,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 1 end I global MY,internal_Nm,-7209.955860256781,-7209.955860256763,1.8189894035458565e-11,2.522885630372047e-13,0.0001,1e-06,0.0073099558602567815,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 1 end J axial,internal_N,-12399.573535509086,-12399.573535509073,1.2732925824820995e-11,1.0268841737465629e-13,0.0001,1e-06,0.012499573535509085,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 1 end J shear,internal_N,-3003.932338805328,-3003.9323388053745,4.638422979041934e-11,1.5441169959529271e-12,0.0001,1e-06,0.0031039323388053278,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 1 end J global MY,internal_Nm,-4805.773494964533,-4805.773494964553,2.000888343900442e-11,4.163509466263784e-13,0.0001,1e-06,0.0049057734949645325,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 2 end I axial,internal_N,2996.067661194713,2996.067661195062,3.4924596548080444e-10,1.1656811693683146e-11,0.0001,1e-06,0.0030960676611947124,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 2 end I shear,internal_N,-1600.426464490914,-1600.42646449092,5.9117155615240335e-12,3.693837669326791e-13,0.0001,1e-06,0.001700426464490914,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 2 end I global MY,internal_Nm,4805.773494964533,4805.773494964543,1.000444171950221e-11,2.081754733131892e-13,0.0001,1e-06,0.0049057734949645325,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 2 end J axial,internal_N,-2996.067661194713,-2996.0676611945964,1.1641532182693481e-10,3.885603897894382e-12,0.0001,1e-06,0.0030960676611947124,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 2 end J shear,internal_N,1600.426464490914,1600.4264644909213,7.275957614183426e-12,4.5462617468637426e-13,0.0001,1e-06,0.001700426464490914,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 2 end J global MY,internal_Nm,4796.78529198095,4796.78529198096,1.000444171950221e-11,2.0856555193802788e-13,0.0001,1e-06,0.0048967852919809506,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 3 end I axial,internal_N,10600.426464490916,10600.426464490916,0.0,0.0,0.0001,1e-06,0.010700426464490915,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 3 end I shear,internal_N,2996.067661194692,2996.0676611946838,8.185452315956354e-12,2.7320652407070067e-13,0.0001,1e-06,0.0030960676611946915,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 3 end I global MY,internal_Nm,-4796.785291980948,-4796.785291980952,3.637978807091713e-12,7.584201888655562e-14,0.0001,1e-06,0.004896785291980949,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 3 end J axial,internal_N,-10600.426464490916,-10600.426464490924,7.275957614183426e-12,6.863834807548804e-14,0.0001,1e-06,0.010700426464490915,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 3 end J shear,internal_N,-2996.067661194692,-2996.0676611946765,1.546140993013978e-11,5.160567676891013e-13,0.0001,1e-06,0.0030960676611946915,PASS
+Portal frame,Asymmetric gravity and sway,Frame member 3 end J global MY,internal_Nm,-7187.485352797819,-7187.485352797808,1.0913936421275139e-11,1.5184638139160521e-13,0.0001,1e-06,0.007287485352797819,PASS
+Portal frame,Asymmetric gravity and sway,ΣFX about global origin,equilibrium_N,0.0,1.4551915228366852e-11,1.4551915228366852e-11,,0.0001,1e-06,0.0001,PASS
+Portal frame,Asymmetric gravity and sway,ΣFY about global origin,equilibrium_N,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Asymmetric gravity and sway,ΣFZ about global origin,equilibrium_N,0.0,1.8189894035458565e-12,1.8189894035458565e-12,,0.0001,1e-06,0.0001,PASS
+Portal frame,Asymmetric gravity and sway,ΣMX about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS
+Portal frame,Asymmetric gravity and sway,ΣMY about global origin,equilibrium_Nm,0.0,-1.1641532182693481e-10,1.1641532182693481e-10,,0.0001,1e-06,0.0001,PASS
+Portal frame,Asymmetric gravity and sway,ΣMZ about global origin,equilibrium_Nm,0.0,0.0,0.0,,0.0001,1e-06,0.0001,PASS

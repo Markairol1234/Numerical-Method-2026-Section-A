@@ -1,0 +1,1801 @@
+{
+  "format": "bridge-geometry-revision/1",
+  "revision": "R1",
+  "date": "2026-11-06",
+  "status": "CONCEPTUAL GEOMETRY REVISION \u2014 NOT AS-BUILT / NOT ANALYSIS READY",
+  "generator": "workbench_geometry_revision.py",
+  "source": {
+    "folder": "C:\\Users\\Maria Arianna\\Desktop\\Structural_Project_References\\Photo_Refined_12_Models\\sydney_harbour_bridge",
+    "identity": "bridge source sydney_harbour_bridge",
+    "file_sha256": {
+      "members.csv": "8bae8efec5e6ca7c0179de9c73c38d4005baca3c56ab20de8000429e424dfa1f",
+      "model_metadata.json": "fe4420bcdee6e4dfe91ac3398dfbec16ed171baff67e3eae42e690da6e7be56a",
+      "nodes.csv": "a1616f343a13da613c26bbcf50a49f3d8c7a4e5c1abb1ad91c3a7f8850d3a309",
+      "supports.csv": "9859b7fe472c698fbf6e72ac94a2a79f3abb65b14a9756e29710112873d675f4",
+      "validation.json": "caf9c22bb3aa43b986457fae0a92d771714969f58ef5e5becdab7a3f2396bb14",
+      "visual_context.csv": "124d7450780418d9b5a1f5c484d9a839652b3f4dd3737a1abec72e179937a563"
+    },
+    "geometry_digest": "aedd02904c23bd576a3cfc8f545055f32a19abbbf093b5fcb8dc46c27586760d",
+    "nodes": 319,
+    "members": 852,
+    "classification": "Landmark-specific conceptual geometry, NOT AS-BUILT / NOT ANALYSIS READY"
+  },
+  "revised": {
+    "file": "sydney_harbour_bridge_R1.geometry.json",
+    "file_sha256": "173ba5d42948f1bbc46a9e704e78c15819c627b93057d1f7756181190a4f24fc",
+    "geometry_digest": "d60da8855e6a484feb15041e523a0bb0326a97d9be1875d71023af38cc077d30",
+    "digest_scheme": "bridge-geometry-digest/1",
+    "nodes": 319,
+    "members": 852,
+    "group_counts": {
+      "ARCH_CHORD": 112,
+      "ARCH_DIAGONAL": 56,
+      "ARCH_LATERAL": 56,
+      "ARCH_TRANSVERSE": 58,
+      "ARCH_WEB": 58,
+      "DECK_CHORD": 196,
+      "DECK_PLAN_BRACE": 28,
+      "DECK_WEB": 114,
+      "FLOOR_BEAM": 116,
+      "HANGER": 46,
+      "SPANDREL_POST": 12
+    },
+    "total_member_length_m": 20386.412614918077
+  },
+  "id_policy": "Retired IDs are never reused. New IDs are allocated from max(source ID) + 1 in ascending order of the retired ID they replace.",
+  "retired_members": [
+    {
+      "id": 511,
+      "start": 204,
+      "end": 233,
+      "group": "ARCH_WEB",
+      "length_m": 57.3,
+      "replaced_by": 853
+    },
+    {
+      "id": 514,
+      "start": 205,
+      "end": 234,
+      "group": "ARCH_WEB",
+      "length_m": 51.927550999999994,
+      "replaced_by": 854
+    },
+    {
+      "id": 517,
+      "start": 206,
+      "end": 235,
+      "group": "ARCH_WEB",
+      "length_m": 46.953062,
+      "replaced_by": 855
+    },
+    {
+      "id": 589,
+      "start": 230,
+      "end": 259,
+      "group": "ARCH_WEB",
+      "length_m": 46.953062,
+      "replaced_by": 856
+    },
+    {
+      "id": 592,
+      "start": 231,
+      "end": 260,
+      "group": "ARCH_WEB",
+      "length_m": 51.927550999999994,
+      "replaced_by": 857
+    },
+    {
+      "id": 595,
+      "start": 232,
+      "end": 261,
+      "group": "ARCH_WEB",
+      "length_m": 57.3,
+      "replaced_by": 858
+    },
+    {
+      "id": 653,
+      "start": 262,
+      "end": 291,
+      "group": "ARCH_WEB",
+      "length_m": 57.3,
+      "replaced_by": 859
+    },
+    {
+      "id": 656,
+      "start": 263,
+      "end": 292,
+      "group": "ARCH_WEB",
+      "length_m": 51.927550999999994,
+      "replaced_by": 860
+    },
+    {
+      "id": 659,
+      "start": 264,
+      "end": 293,
+      "group": "ARCH_WEB",
+      "length_m": 46.953062,
+      "replaced_by": 861
+    },
+    {
+      "id": 731,
+      "start": 288,
+      "end": 317,
+      "group": "ARCH_WEB",
+      "length_m": 46.953062,
+      "replaced_by": 862
+    },
+    {
+      "id": 734,
+      "start": 289,
+      "end": 318,
+      "group": "ARCH_WEB",
+      "length_m": 51.927550999999994,
+      "replaced_by": 863
+    },
+    {
+      "id": 737,
+      "start": 290,
+      "end": 319,
+      "group": "ARCH_WEB",
+      "length_m": 57.3,
+      "replaced_by": 864
+    }
+  ],
+  "added_members": [
+    {
+      "id": 853,
+      "start": 30,
+      "end": 233,
+      "group": "ARCH_WEB",
+      "length_m": 21.299999999999997,
+      "replaces": 511,
+      "kept_spandrel_post": 512
+    },
+    {
+      "id": 854,
+      "start": 31,
+      "end": 234,
+      "group": "ARCH_WEB",
+      "length_m": 29.661734999999993,
+      "replaces": 514,
+      "kept_spandrel_post": 515
+    },
+    {
+      "id": 855,
+      "start": 32,
+      "end": 235,
+      "group": "ARCH_WEB",
+      "length_m": 37.404082,
+      "replaces": 517,
+      "kept_spandrel_post": 518
+    },
+    {
+      "id": 856,
+      "start": 56,
+      "end": 259,
+      "group": "ARCH_WEB",
+      "length_m": 37.404082,
+      "replaces": 589,
+      "kept_spandrel_post": 590
+    },
+    {
+      "id": 857,
+      "start": 57,
+      "end": 260,
+      "group": "ARCH_WEB",
+      "length_m": 29.661734999999993,
+      "replaces": 592,
+      "kept_spandrel_post": 593
+    },
+    {
+      "id": 858,
+      "start": 58,
+      "end": 261,
+      "group": "ARCH_WEB",
+      "length_m": 21.299999999999997,
+      "replaces": 595,
+      "kept_spandrel_post": 596
+    },
+    {
+      "id": 859,
+      "start": 88,
+      "end": 291,
+      "group": "ARCH_WEB",
+      "length_m": 21.299999999999997,
+      "replaces": 653,
+      "kept_spandrel_post": 654
+    },
+    {
+      "id": 860,
+      "start": 89,
+      "end": 292,
+      "group": "ARCH_WEB",
+      "length_m": 29.661734999999993,
+      "replaces": 656,
+      "kept_spandrel_post": 657
+    },
+    {
+      "id": 861,
+      "start": 90,
+      "end": 293,
+      "group": "ARCH_WEB",
+      "length_m": 37.404082,
+      "replaces": 659,
+      "kept_spandrel_post": 660
+    },
+    {
+      "id": 862,
+      "start": 114,
+      "end": 317,
+      "group": "ARCH_WEB",
+      "length_m": 37.404082,
+      "replaces": 731,
+      "kept_spandrel_post": 732
+    },
+    {
+      "id": 863,
+      "start": 115,
+      "end": 318,
+      "group": "ARCH_WEB",
+      "length_m": 29.661734999999993,
+      "replaces": 734,
+      "kept_spandrel_post": 735
+    },
+    {
+      "id": 864,
+      "start": 116,
+      "end": 319,
+      "group": "ARCH_WEB",
+      "length_m": 21.299999999999997,
+      "replaces": 737,
+      "kept_spandrel_post": 738
+    }
+  ],
+  "supports": [
+    {
+      "node": 204,
+      "restraint": "TBD",
+      "status": "CONCEPTUAL_SUPPORT_LOCATION_ONLY"
+    },
+    {
+      "node": 232,
+      "restraint": "TBD",
+      "status": "CONCEPTUAL_SUPPORT_LOCATION_ONLY"
+    },
+    {
+      "node": 262,
+      "restraint": "TBD",
+      "status": "CONCEPTUAL_SUPPORT_LOCATION_ONLY"
+    },
+    {
+      "node": 290,
+      "restraint": "TBD",
+      "status": "CONCEPTUAL_SUPPORT_LOCATION_ONLY"
+    }
+  ],
+  "unconnected_crossings_kept": [
+    {
+      "members": [
+        29,
+        427
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        2.155714,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        29,
+        513
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_DIAGONAL"
+      ],
+      "point": [
+        9.849181,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        30,
+        428
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        20.12,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        30,
+        516
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_DIAGONAL"
+      ],
+      "point": [
+        31.553731,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        31,
+        429
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        38.084285,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        31,
+        457
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_CHORD"
+      ],
+      "point": [
+        50.590801,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        31,
+        519
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_DIAGONAL"
+      ],
+      "point": [
+        39.100783,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        32,
+        430
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        56.048571,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        33,
+        431
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        74.012857,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        34,
+        432
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        91.977143,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        35,
+        433
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        109.941428,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        36,
+        434
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        127.905714,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        37,
+        435
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        145.87,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        38,
+        436
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        163.834285,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        39,
+        437
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        181.798571,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        40,
+        438
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        199.762857,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        41,
+        439
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        217.727143,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        42,
+        440
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        235.691428,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        43,
+        441
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        253.655714,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        44,
+        442
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        271.62,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        45,
+        443
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        289.584285,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        46,
+        444
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        307.548571,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        47,
+        445
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        325.512857,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        48,
+        446
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        343.477143,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        49,
+        447
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        361.441428,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        50,
+        448
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        379.405714,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        51,
+        449
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        397.37,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        52,
+        450
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        415.334285,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        53,
+        451
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        433.298571,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        54,
+        452
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        451.262857,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        54,
+        480
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_CHORD"
+      ],
+      "point": [
+        452.409199,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        54,
+        588
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_DIAGONAL"
+      ],
+      "point": [
+        463.899217,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        55,
+        453
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        469.227143,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        55,
+        591
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_DIAGONAL"
+      ],
+      "point": [
+        471.446269,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        56,
+        454
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        487.191428,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        56,
+        594
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_DIAGONAL"
+      ],
+      "point": [
+        493.150819,
+        -18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        57,
+        427
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        8.982143,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        58,
+        428
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        26.946429,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        59,
+        429
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        44.910714,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        60,
+        430
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        62.875,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        61,
+        431
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        80.839286,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        62,
+        432
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        98.803572,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        63,
+        433
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        116.767857,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        64,
+        434
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        134.732143,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        65,
+        435
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        152.696428,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        66,
+        436
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        170.660714,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        67,
+        437
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        188.625,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        68,
+        438
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        206.589286,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        69,
+        439
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        224.553572,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        70,
+        440
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        242.517857,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        71,
+        441
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        260.482143,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        72,
+        442
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        278.446429,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        73,
+        443
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        296.410714,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        74,
+        444
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        314.375,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        75,
+        445
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        332.339286,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        76,
+        446
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        350.303571,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        77,
+        447
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        368.267857,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        78,
+        448
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        386.232143,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        79,
+        449
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        404.196429,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        80,
+        450
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        422.160714,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        81,
+        451
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        440.125,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        82,
+        452
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        458.089286,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        83,
+        453
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        476.053571,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        84,
+        454
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        494.017857,
+        0.0,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        85,
+        427
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        15.808572,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        85,
+        655
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_DIAGONAL"
+      ],
+      "point": [
+        9.849181,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        86,
+        428
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        33.772857,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        86,
+        658
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_DIAGONAL"
+      ],
+      "point": [
+        31.553731,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        87,
+        429
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        51.737143,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        87,
+        599
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_CHORD"
+      ],
+      "point": [
+        50.590801,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        87,
+        661
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_DIAGONAL"
+      ],
+      "point": [
+        39.100783,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        88,
+        430
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        69.701429,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        89,
+        431
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        87.665715,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        90,
+        432
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        105.63,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        91,
+        433
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        123.594286,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        92,
+        434
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        141.558572,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        93,
+        435
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        159.522857,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        94,
+        436
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        177.487143,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        95,
+        437
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        195.451429,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        96,
+        438
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        213.415715,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        97,
+        439
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        231.38,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        98,
+        440
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        249.344286,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        99,
+        441
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        267.308572,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        100,
+        442
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        285.272857,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        101,
+        443
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        303.237143,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        102,
+        444
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        321.201429,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        103,
+        445
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        339.165715,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        104,
+        446
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        357.13,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        105,
+        447
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        375.094286,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        106,
+        448
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        393.058572,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        107,
+        449
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        411.022857,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        108,
+        450
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        428.987143,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        109,
+        451
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        446.951429,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        110,
+        452
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        464.915715,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        110,
+        622
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_CHORD"
+      ],
+      "point": [
+        452.409199,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        110,
+        730
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_DIAGONAL"
+      ],
+      "point": [
+        463.899217,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        111,
+        453
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        482.88,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        111,
+        733
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_DIAGONAL"
+      ],
+      "point": [
+        471.446269,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        112,
+        454
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "DECK_PLAN_BRACE"
+      ],
+      "point": [
+        500.844286,
+        18.62,
+        52.0
+      ]
+    },
+    {
+      "members": [
+        112,
+        736
+      ],
+      "groups": [
+        "DECK_CHORD",
+        "ARCH_DIAGONAL"
+      ],
+      "point": [
+        493.150819,
+        18.62,
+        52.0
+      ]
+    }
+  ],
+  "decisions": {
+    "approved": [
+      "New member IDs 853-864; retired IDs are never reused.",
+      "Derived bridge-geometry/1 file plus a separate revision manifest.",
+      "The 12 ARCH_WEB / SPANDREL_POST overlap corrections exactly as in R1: split each ARCH_WEB at its deck node, keep the lower segment as the existing SPANDREL_POST, the upper segment becomes a new ARCH_WEB, remove the duplicated lower ARCH_WEB segment.",
+      "Deck chord and floor beam ends connect at the shared deck nodes (no deck member changes).",
+      "The 84 DECK_PLAN_BRACE crossings stay unconnected.",
+      "The 16 arch-through-deck crossings stay unconnected.",
+      "Original source CSVs and geometry files are preserved."
+    ],
+    "unresolved": [
+      "Support restraints at nodes 204, 232, 262, 290 (TBD; not assigned).",
+      "Whether the 16 arch-through-deck crossings should be connected (separate engineering justification required).",
+      "Actual horizontal deck restraint (deck ends, approach spans, pylons); R1 holds the deck only through 58 vertical members (gravity-only, vertical-connection idealisation; not a claim about real horizontal restraint).",
+      "Materials, sections and beta values.",
+      "Hanger and bracing end fixity (the Stage 4 solver has rigid joints only)."
+    ],
+    "deferred": [
+      "BRIDGE_REVISED results classification (results checker unchanged).",
+      "Workbench launch mode for revised geometry.",
+      "Support conditions; materials, sections, beta; any bridge analysis; test-only properties or supports."
+    ]
+  }
+}

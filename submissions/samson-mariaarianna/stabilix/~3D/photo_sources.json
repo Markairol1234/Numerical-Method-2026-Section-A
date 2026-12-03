@@ -1,0 +1,182 @@
+[
+  {
+    "structure": "forth_bridge",
+    "local_file": "forth_bridge.jpg",
+    "source_page": "https://www.theforthbridges.org/visit-the-forth-bridges/cruise-visitors/",
+    "image_url": "https://www.theforthbridges.org/media/aqvlw0hj/forthrailbridgeovernorthqueensferry21.jpg?format=webp&quality=90&width=1920",
+    "credit": "The Forth Bridges / Transport Scotland",
+    "observed_features": "Large crossed primary braces, smaller deck-support posts, curved lower compression chord; photo shows one outer arm.",
+    "image_size": [
+      1920,
+      1280
+    ],
+    "accessed": "2026-10-13",
+    "method": "Downloaded public image and visually inspected; proportions inferred, not calibrated photogrammetry.",
+    "rights": "Rights remain with original creator; consult source page before redistribution."
+  },
+  {
+    "structure": "quebec_bridge",
+    "local_file": "quebec_bridge.jpg",
+    "source_page": "https://www.patrimoine-culturel.gouv.qc.ca/detail.do?id=105319&methode=consulter&type=bien",
+    "image_url": "https://www.patrimoine-culturel.gouv.qc.ca/document/rpcq_bien_105319_206515.JPG?id=206515",
+    "credit": "Quebec cultural heritage register",
+    "observed_features": "Lower chords dip to pier bearings. Central suspended span has a rounded top chord; main truss peaks stand over piers.",
+    "image_size": [
+      1001,
+      667
+    ],
+    "accessed": "2026-10-13",
+    "method": "Downloaded public image and visually inspected; proportions inferred, not calibrated photogrammetry.",
+    "rights": "Rights remain with original creator; consult source page before redistribution."
+  },
+  {
+    "structure": "howrah_bridge",
+    "local_file": "howrah_bridge.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Howrah_Bridge,_Kolkota.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Howrah_Bridge%2C_Kolkota.jpg",
+    "credit": "Wikimedia Commons; consult file page for author/license",
+    "observed_features": "Roadway is below the main lower chord, on hangers. Main side truss has large diagonals and intermediate horizontal ties.",
+    "image_size": [
+      3008,
+      2000
+    ],
+    "accessed": "2026-10-13",
+    "method": "Downloaded public image and visually inspected; proportions inferred, not calibrated photogrammetry.",
+    "rights": "Rights remain with original creator; consult source page before redistribution."
+  },
+  {
+    "structure": "sydney_harbour_bridge",
+    "local_file": "sydney_harbour_bridge.jpg",
+    "source_page": "https://destinationhistorypod.com/episodes/harbourbridge",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/5e96b5d3cb31dd25c33d48ae/1595570782417-VZJXJV0PLI5F1TWNE35U/Sydney_Harbour_Bridge_seen_from_the_Kirribilli_Lookout%2C_Bradfield_Park%2C_Kirribilli%2C_NSW_07.jpg",
+    "credit": "Destination: History; image attribution on source page",
+    "observed_features": "Stepped granite pylons, recessed arched openings and a substantial trussed deck are clearly visible. Oblique view does not establish a new arch curve.",
+    "image_size": [
+      2500,
+      3333
+    ],
+    "accessed": "2026-10-13",
+    "method": "Downloaded public image and visually inspected; proportions inferred, not calibrated photogrammetry.",
+    "rights": "Rights remain with original creator; consult source page before redistribution."
+  },
+  {
+    "structure": "hell_gate_bridge",
+    "local_file": "hell_gate_bridge.jpg",
+    "source_page": "https://www.alpsroads.net/roads/ny/hell_gate/",
+    "image_url": "https://www.alpsroads.net/roads/ny/hell_gate/apn.jpg",
+    "credit": "Alps Roads / New York Roads",
+    "observed_features": "Deep end arch web, tall masonry portal with arched openings and projecting cornice; overhead railway gantries.",
+    "image_size": [
+      999,
+      496
+    ],
+    "accessed": "2026-10-13",
+    "method": "Downloaded public image and visually inspected; proportions inferred, not calibrated photogrammetry.",
+    "rights": "Rights remain with original creator; consult source page before redistribution."
+  },
+  {
+    "structure": "bayonne_bridge",
+    "local_file": "bayonne_bridge.jpg",
+    "source_page": "https://www.enr.com/articles/43816-overseeing-the-engineering-feat-of-raising-a-roadway",
+    "image_url": "https://www.enr.com/ext/resources/Issues/National_Issues/2018/01-Jan/22-Jan/BAYONNE-BRIDGE-ENR-PICTURE.jpg?height=635&t=1516745513&width=1200",
+    "credit": "Engineering News-Record; source-page credit applies",
+    "observed_features": "Construction-era photo shows the raised deck, dense arch web and tall end spandrel framing. Lower old roadway, scaffolding and temporary works are excluded.",
+    "image_size": [
+      900,
+      550
+    ],
+    "accessed": "2026-10-13",
+    "method": "Downloaded public image and visually inspected; proportions inferred, not calibrated photogrammetry.",
+    "rights": "Rights remain with original creator; consult source page before redistribution."
+  },
+  {
+    "structure": "golden_gate_bridge",
+    "local_file": "golden_gate_bridge.jpeg",
+    "source_page": "https://unsplash.com/photos/golden-gate-bridge-san-francisco-california-Mg9452EQsE0",
+    "image_url": "https://images.unsplash.com/photo-1609521803913-2cf36bae0cc8?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=3000",
+    "credit": "saira / Unsplash",
+    "observed_features": "Four deep transverse tower struts above the roadway; tapered tower uprights and short projections above cable saddles.",
+    "image_size": [
+      3000,
+      4500
+    ],
+    "accessed": "2026-10-13",
+    "method": "Downloaded public image and visually inspected; proportions inferred, not calibrated photogrammetry.",
+    "rights": "Rights remain with original creator; consult source page before redistribution."
+  },
+  {
+    "structure": "akashi_kaikyo_bridge",
+    "local_file": "akashi_kaikyo_bridge.jpg",
+    "source_page": "https://www.kansai.co.jp/kp-stream/insights/1/",
+    "image_url": "https://asset.kansai.co.jp/uploads/kpstream/images/works01_img01.jpg",
+    "credit": "Kansai Paint / KP Stream",
+    "observed_features": "Four large crossed-bracing bays above the roadway, large lower cross-brace, triangulated deep deck and tapering tower legs.",
+    "image_size": [
+      2000,
+      800
+    ],
+    "accessed": "2026-10-13",
+    "method": "Downloaded public image and visually inspected; proportions inferred, not calibrated photogrammetry.",
+    "rights": "Rights remain with original creator; consult source page before redistribution."
+  },
+  {
+    "structure": "brooklyn_bridge",
+    "local_file": "brooklyn_bridge.jpg",
+    "source_page": "https://www.roadsanddestinations.com/walking-across-brooklyn-bridge/",
+    "image_url": "https://www.roadsanddestinations.com/wp-content/uploads/2024/08/Walking-across-Brooklyn-Bridge-Roads-and-Destinations.-.jpg",
+    "credit": "Roads and Destinations",
+    "observed_features": "Three masonry shafts frame two pointed Gothic openings. Four main cables have a close central pair, plus prominent sloping stays.",
+    "image_size": [
+      1500,
+      1000
+    ],
+    "accessed": "2026-10-13",
+    "method": "Downloaded public image and visually inspected; proportions inferred, not calibrated photogrammetry.",
+    "rights": "Rights remain with original creator; consult source page before redistribution."
+  },
+  {
+    "structure": "millau_viaduct",
+    "local_file": "millau_viaduct.jpg",
+    "source_page": "https://www.tourisme-aveyron.com/nl/ontdekken/viaduct-van-millau/ontdek-viaduct-van-millau",
+    "image_url": "https://www.tourisme-aveyron.com/sites/default/files/upload/a-voir-a-faire/decouvrir-l-aveyron/sites-a-visiter/viaduc-de-millau/1-viaduc-de-millau-decouvrir/diaporama/d-en-bas-003.jpg",
+    "credit": "Aveyron Tourism",
+    "observed_features": "Concrete pier is tapered and splits into nearly parallel upper shafts with a narrow vertical opening; it is not a wide V. Smooth box deck.",
+    "image_size": [
+      2000,
+      3008
+    ],
+    "accessed": "2026-10-13",
+    "method": "Downloaded public image and visually inspected; proportions inferred, not calibrated photogrammetry.",
+    "rights": "Rights remain with original creator; consult source page before redistribution."
+  },
+  {
+    "structure": "eiffel_tower",
+    "local_file": "eiffel_tower.jpg",
+    "source_page": "https://www.expedia.it/stories/tour-eiffel-a-parigi-15-cose-da-sapere-tra-dritte-e-curiosita/",
+    "image_url": "https://a.travel-assets.com/findyours-php/viewfinder/images/res40/35000/35579.jpg",
+    "credit": "Expedia / travel-assets; consult source-page credit",
+    "observed_features": "Deep lattice belts below the main platforms, pronounced first-floor arch spandrels, larger shaft bracing bays and a summit pavilion below the antenna.",
+    "image_size": [
+      1024,
+      1365
+    ],
+    "accessed": "2026-10-13",
+    "method": "Downloaded public image and visually inspected; proportions inferred, not calibrated photogrammetry.",
+    "rights": "Rights remain with original creator; consult source page before redistribution."
+  },
+  {
+    "structure": "tokyo_tower",
+    "local_file": "tokyo_tower.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:TaroTokyo20110213-TokyoTower-01min.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/TaroTokyo20110213-TokyoTower-01min.jpg",
+    "credit": "Wikimedia Commons; consult file page for author/license",
+    "observed_features": "Broadly cross-braced lower tower; orange/white bands, boxed main deck and a narrow cylindrical stepped antenna above the top deck.",
+    "image_size": [
+      600,
+      1207
+    ],
+    "accessed": "2026-10-13",
+    "method": "Downloaded public image and visually inspected; proportions inferred, not calibrated photogrammetry.",
+    "rights": "Rights remain with original creator; consult source page before redistribution."
+  }
+]

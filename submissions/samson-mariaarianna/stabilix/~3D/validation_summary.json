@@ -1,0 +1,302 @@
+[
+  {
+    "name": "Sydney Harbour Bridge",
+    "nodes": 319,
+    "members": 852,
+    "components": 1,
+    "isolated_nodes": 0,
+    "duplicate_pairs": 0,
+    "zero_length_members": 0,
+    "support_locations": 4,
+    "finite_coordinates": true,
+    "bounds_m": [
+      [
+        0.0,
+        -24.5,
+        16.0
+      ],
+      [
+        503.0,
+        24.5,
+        134.0
+      ]
+    ],
+    "scope": "Incidence and geometric checks only. Crossed lines connect only if they share an exported node ID. Not a stiffness, mechanism, load or stability check.",
+    "status": "PASS"
+  },
+  {
+    "name": "Hell Gate Bridge",
+    "nodes": 297,
+    "members": 792,
+    "components": 1,
+    "isolated_nodes": 0,
+    "duplicate_pairs": 0,
+    "zero_length_members": 0,
+    "support_locations": 4,
+    "finite_coordinates": true,
+    "bounds_m": [
+      [
+        0.0,
+        -15.0,
+        6.0
+      ],
+      [
+        297.8,
+        15.0,
+        93.0
+      ]
+    ],
+    "scope": "Incidence and geometric checks only. Crossed lines connect only if they share an exported node ID. Not a stiffness, mechanism, load or stability check.",
+    "status": "PASS"
+  },
+  {
+    "name": "Bayonne Bridge",
+    "nodes": 447,
+    "members": 1234,
+    "components": 1,
+    "isolated_nodes": 0,
+    "duplicate_pairs": 0,
+    "zero_length_members": 0,
+    "support_locations": 4,
+    "finite_coordinates": true,
+    "bounds_m": [
+      [
+        0.0,
+        -14.5,
+        6.0
+      ],
+      [
+        510.5,
+        14.5,
+        99.0
+      ]
+    ],
+    "scope": "Incidence and geometric checks only. Crossed lines connect only if they share an exported node ID. Not a stiffness, mechanism, load or stability check.",
+    "status": "PASS"
+  },
+  {
+    "name": "Golden Gate Bridge",
+    "nodes": 800,
+    "members": 1794,
+    "components": 1,
+    "isolated_nodes": 0,
+    "duplicate_pairs": 0,
+    "zero_length_members": 0,
+    "support_locations": 12,
+    "finite_coordinates": true,
+    "bounds_m": [
+      [
+        -343.0,
+        -14.58,
+        0.0
+      ],
+      [
+        1623.0,
+        14.58,
+        227.0
+      ]
+    ],
+    "scope": "Incidence and geometric checks only. Crossed lines connect only if they share an exported node ID. Not a stiffness, mechanism, load or stability check.",
+    "status": "PASS"
+  },
+  {
+    "name": "Akashi Kaikyo Bridge",
+    "nodes": 1568,
+    "members": 2906,
+    "components": 1,
+    "isolated_nodes": 0,
+    "duplicate_pairs": 0,
+    "zero_length_members": 0,
+    "support_locations": 12,
+    "finite_coordinates": true,
+    "bounds_m": [
+      [
+        -960.0,
+        -19.17,
+        0.0
+      ],
+      [
+        2951.0,
+        19.17,
+        297.0
+      ]
+    ],
+    "scope": "Incidence and geometric checks only. Crossed lines connect only if they share an exported node ID. Not a stiffness, mechanism, load or stability check.",
+    "status": "PASS"
+  },
+  {
+    "name": "Brooklyn Bridge",
+    "nodes": 616,
+    "members": 1377,
+    "components": 1,
+    "isolated_nodes": 0,
+    "duplicate_pairs": 0,
+    "zero_length_members": 0,
+    "support_locations": 22,
+    "finite_coordinates": true,
+    "bounds_m": [
+      [
+        -283.46,
+        -12.95,
+        0.0
+      ],
+      [
+        769.76,
+        12.95,
+        84.3
+      ]
+    ],
+    "scope": "Incidence and geometric checks only. Crossed lines connect only if they share an exported node ID. Not a stiffness, mechanism, load or stability check.",
+    "status": "PASS"
+  },
+  {
+    "name": "Forth Bridge",
+    "nodes": 861,
+    "members": 2008,
+    "components": 1,
+    "isolated_nodes": 0,
+    "duplicate_pairs": 0,
+    "zero_length_members": 0,
+    "support_locations": 16,
+    "finite_coordinates": true,
+    "bounds_m": [
+      [
+        0.0,
+        -18.96,
+        0.0
+      ],
+      [
+        1457.2,
+        18.96,
+        107.0
+      ]
+    ],
+    "scope": "Incidence and geometric checks only. Crossed lines connect only if they share an exported node ID. Not a stiffness, mechanism, load or stability check.",
+    "status": "PASS"
+  },
+  {
+    "name": "Quebec Bridge",
+    "nodes": 645,
+    "members": 1617,
+    "components": 1,
+    "isolated_nodes": 0,
+    "duplicate_pairs": 0,
+    "zero_length_members": 0,
+    "support_locations": 8,
+    "finite_coordinates": true,
+    "bounds_m": [
+      [
+        0.0,
+        -14.5,
+        0.0
+      ],
+      [
+        987.0,
+        14.5,
+        104.0
+      ]
+    ],
+    "scope": "Incidence and geometric checks only. Crossed lines connect only if they share an exported node ID. Not a stiffness, mechanism, load or stability check.",
+    "status": "PASS"
+  },
+  {
+    "name": "Howrah Bridge",
+    "nodes": 495,
+    "members": 1192,
+    "components": 1,
+    "isolated_nodes": 0,
+    "duplicate_pairs": 0,
+    "zero_length_members": 0,
+    "support_locations": 8,
+    "finite_coordinates": true,
+    "bounds_m": [
+      [
+        0.0,
+        -12.5,
+        0.0
+      ],
+      [
+        655.2,
+        12.5,
+        88.0
+      ]
+    ],
+    "scope": "Incidence and geometric checks only. Crossed lines connect only if they share an exported node ID. Not a stiffness, mechanism, load or stability check.",
+    "status": "PASS"
+  },
+  {
+    "name": "Millau Viaduct",
+    "nodes": 1009,
+    "members": 2046,
+    "components": 1,
+    "isolated_nodes": 0,
+    "duplicate_pairs": 0,
+    "zero_length_members": 0,
+    "support_locations": 3,
+    "finite_coordinates": true,
+    "bounds_m": [
+      [
+        0.0,
+        -16.0,
+        -112.0
+      ],
+      [
+        2460.0,
+        16.0,
+        87.0
+      ]
+    ],
+    "scope": "Incidence and geometric checks only. Crossed lines connect only if they share an exported node ID. Not a stiffness, mechanism, load or stability check.",
+    "status": "PASS"
+  },
+  {
+    "name": "Eiffel Tower",
+    "nodes": 496,
+    "members": 1653,
+    "components": 1,
+    "isolated_nodes": 0,
+    "duplicate_pairs": 0,
+    "zero_length_members": 0,
+    "support_locations": 16,
+    "finite_coordinates": true,
+    "bounds_m": [
+      [
+        -62.5,
+        -62.5,
+        0.0
+      ],
+      [
+        62.5,
+        62.5,
+        330.0
+      ]
+    ],
+    "scope": "Incidence and geometric checks only. Crossed lines connect only if they share an exported node ID. Not a stiffness, mechanism, load or stability check.",
+    "status": "PASS"
+  },
+  {
+    "name": "Tokyo Tower",
+    "nodes": 505,
+    "members": 1941,
+    "components": 1,
+    "isolated_nodes": 0,
+    "duplicate_pairs": 0,
+    "zero_length_members": 0,
+    "support_locations": 16,
+    "finite_coordinates": true,
+    "bounds_m": [
+      [
+        -40.0,
+        -40.0,
+        0.0
+      ],
+      [
+        40.0,
+        40.0,
+        333.0
+      ]
+    ],
+    "scope": "Incidence and geometric checks only. Crossed lines connect only if they share an exported node ID. Not a stiffness, mechanism, load or stability check.",
+    "status": "PASS"
+  }
+]

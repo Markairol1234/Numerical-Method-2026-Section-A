@@ -1,0 +1,210 @@
+{
+  "format": "bridge-definitions/1",
+  "schema_version": "4.2.0",
+  "frame": "BRIDGE_ZUP",
+  "name": "MULTI_3D synthetic cantilever",
+  "description": "Synthetic horizontal cantilever along bridge X (L = 4 m), fixed at node 1, with tip loads FX = 50 kN, FY = 10 kN, FZ = -20 kN and MX = 5 kN*m at node 2. beta = 0, so local y is vertical: I_strong carries vertical (Z) bending and I_weak horizontal (Y) bending.",
+  "materials": [
+    {
+      "id": "SYN_STEEL",
+      "E": {
+        "value": 200000000000.0,
+        "unit": "Pa",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py MULTI_3D"
+        }
+      },
+      "G": {
+        "value": 80000000000.0,
+        "unit": "Pa",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py MULTI_3D"
+        }
+      },
+      "density": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "SYN_SEC",
+      "A": {
+        "value": 0.02,
+        "unit": "m2",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py MULTI_3D"
+        }
+      },
+      "I_strong": {
+        "value": 0.0003,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py MULTI_3D"
+        }
+      },
+      "I_weak": {
+        "value": 0.0001,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py MULTI_3D"
+        }
+      },
+      "J": {
+        "value": 0.0002,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py MULTI_3D"
+        }
+      }
+    }
+  ],
+  "group_assignments": [
+    {
+      "group": "MEMBERS",
+      "material": "SYN_STEEL",
+      "section": "SYN_SEC",
+      "beta": {
+        "value": 0,
+        "unit": "rad",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py MULTI_3D"
+        }
+      },
+      "release_i": [
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected"
+      ],
+      "release_j": [
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected"
+      ],
+      "provenance": {
+        "basis": "source",
+        "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+        "reference": "workbench_synthetic_benchmarks.py MULTI_3D"
+      }
+    }
+  ],
+  "member_overrides": [],
+  "supports": [
+    {
+      "node": 1,
+      "restraints": [
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained"
+      ],
+      "provenance": {
+        "basis": "source",
+        "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+        "reference": "workbench_synthetic_benchmarks.py MULTI_3D"
+      }
+    }
+  ],
+  "load_cases": [
+    {
+      "id": "LC1",
+      "title": "tip loads",
+      "category": "synthetic",
+      "provenance": {
+        "basis": "source",
+        "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+        "reference": "workbench_synthetic_benchmarks.py MULTI_3D"
+      }
+    }
+  ],
+  "loads": [
+    {
+      "id": "P_FX",
+      "case": "LC1",
+      "kind": "nodal",
+      "direction": "FX",
+      "target": 2,
+      "value": {
+        "value": 50.0,
+        "unit": "kN",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py MULTI_3D"
+        }
+      }
+    },
+    {
+      "id": "P_FY",
+      "case": "LC1",
+      "kind": "nodal",
+      "direction": "FY",
+      "target": 2,
+      "value": {
+        "value": 10.0,
+        "unit": "kN",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py MULTI_3D"
+        }
+      }
+    },
+    {
+      "id": "P_FZ",
+      "case": "LC1",
+      "kind": "nodal",
+      "direction": "FZ",
+      "target": 2,
+      "value": {
+        "value": -20.0,
+        "unit": "kN",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py MULTI_3D"
+        }
+      }
+    },
+    {
+      "id": "P_MX",
+      "case": "LC1",
+      "kind": "nodal",
+      "direction": "MX",
+      "target": 2,
+      "value": {
+        "value": 5.0,
+        "unit": "kN*m",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py MULTI_3D"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "format": "bridge-geometry/1",
+  "frame": "BRIDGE_ZUP",
+  "units": {
+    "length": "m"
+  },
+  "name": "ROUND_TRIP geometry",
+  "description": "Synthetic space frame: member 1 inclined in the bridge XZ plane, member 2 horizontal along bridge Y (beta = 30 deg), member 3 vertical. Node 1 fixed; node 4 restrains UX, UY, UZ and RY (bridge axes). Loads in several directions at nodes 2 and 3. The pipeline result is compared with a direct Stage 4 run on solver-frame inputs written out by hand.",
+  "nodes": [
+    {
+      "id": 1,
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 2,
+      "xyz": [
+        4.0,
+        0.0,
+        3.0
+      ]
+    },
+    {
+      "id": 3,
+      "xyz": [
+        4.0,
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "id": 4,
+      "xyz": [
+        4.0,
+        3.0,
+        0.0
+      ]
+    }
+  ],
+  "members": [
+    {
+      "id": 1,
+      "i": 1,
+      "j": 2,
+      "group": "MEMBERS"
+    },
+    {
+      "id": 2,
+      "i": 2,
+      "j": 3,
+      "group": "MEMBERS"
+    },
+    {
+      "id": 3,
+      "i": 3,
+      "j": 4,
+      "group": "MEMBERS"
+    }
+  ]
+}

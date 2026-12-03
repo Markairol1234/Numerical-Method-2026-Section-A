@@ -1,0 +1,168 @@
+{
+  "format": "bridge-definitions/1",
+  "schema_version": "4.2.0",
+  "frame": "BRIDGE_ZUP",
+  "name": "BM05 Small three-dimensional cantilever member",
+  "description": "Benchmark library BM05 'Small three-dimensional cantilever member' (frozen, independent references) rewritten in bridge axes: coordinates, supports and loads converted; values and sources unchanged.",
+  "materials": [
+    {
+      "id": "B05_STEEL",
+      "E": {
+        "value": 200000000000.0,
+        "unit": "Pa",
+        "provenance": {
+          "basis": "source",
+          "source": "Phase 4.3 specification (user-supplied illustrative inputs)",
+          "reference": "Benchmark 05"
+        },
+        "note": "Illustrative verification input; not a real structure, not a design source, not a bridge property"
+      },
+      "G": {
+        "value": 77000000000.0,
+        "unit": "Pa",
+        "provenance": {
+          "basis": "source",
+          "source": "Phase 4.3 specification (user-supplied illustrative inputs)",
+          "reference": "Benchmark 05"
+        },
+        "note": "Illustrative verification input; not a real structure, not a design source, not a bridge property"
+      },
+      "density": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "B05_SEC",
+      "A": {
+        "value": 0.01,
+        "unit": "m2",
+        "provenance": {
+          "basis": "source",
+          "source": "Phase 4.3 specification (user-supplied illustrative inputs)",
+          "reference": "Benchmark 05"
+        },
+        "note": "Illustrative verification input; not a real structure, not a design source, not a bridge property"
+      },
+      "I_strong": {
+        "value": 8e-06,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "Phase 4.3 specification (user-supplied illustrative inputs)",
+          "reference": "Benchmark 05"
+        },
+        "note": "Illustrative verification input; not a real structure, not a design source, not a bridge property"
+      },
+      "I_weak": {
+        "value": 5e-06,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "Phase 4.3 specification (user-supplied illustrative inputs)",
+          "reference": "Benchmark 05"
+        },
+        "note": "Illustrative verification input; not a real structure, not a design source, not a bridge property"
+      },
+      "J": {
+        "value": 1e-05,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "Phase 4.3 specification (user-supplied illustrative inputs)",
+          "reference": "Benchmark 05"
+        },
+        "note": "Illustrative verification input; not a real structure, not a design source, not a bridge property"
+      }
+    }
+  ],
+  "group_assignments": [
+    {
+      "group": "MEMBERS",
+      "material": "B05_STEEL",
+      "section": "B05_SEC",
+      "beta": {
+        "value": 0.0,
+        "unit": "rad",
+        "provenance": {
+          "basis": "source",
+          "source": "User decision (2026-10-30): REV03 axes, beta = 0",
+          "reference": "Phase 4.3 question on BM05 axes; confirmed in the Phase 4.3A resolution"
+        },
+        "note": "The Y-up result (90 mm) is the reference"
+      },
+      "release_i": [
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected"
+      ],
+      "release_j": [
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected"
+      ],
+      "provenance": {
+        "basis": "source",
+        "source": "workbench_benchmark_library BM05 (Small three-dimensional cantilever member)"
+      }
+    }
+  ],
+  "member_overrides": [],
+  "supports": [
+    {
+      "node": 1,
+      "restraints": [
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained"
+      ],
+      "provenance": {
+        "basis": "source",
+        "source": "workbench_benchmark_library BM05 (Small three-dimensional cantilever member)"
+      },
+      "note": "BM05 supports, reordered to bridge axes"
+    }
+  ],
+  "load_cases": [
+    {
+      "id": "LC1",
+      "title": "10 kN in global +X at node 2",
+      "category": "illustrative",
+      "provenance": {
+        "basis": "source",
+        "source": "workbench_benchmark_library BM05 (Small three-dimensional cantilever member)"
+      }
+    }
+  ],
+  "loads": [
+    {
+      "id": "B05_P",
+      "case": "LC1",
+      "kind": "nodal",
+      "direction": "FX",
+      "target": 2,
+      "value": {
+        "value": 10000.0,
+        "unit": "N",
+        "provenance": {
+          "basis": "source",
+          "source": "Phase 4.3 specification (user-supplied illustrative inputs)",
+          "reference": "Benchmark 05"
+        },
+        "note": "Illustrative verification input; not a real structure, not a design source, not a bridge property"
+      }
+    }
+  ]
+}

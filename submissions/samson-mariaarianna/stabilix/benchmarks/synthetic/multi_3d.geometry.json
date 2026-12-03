@@ -1,0 +1,35 @@
+{
+  "format": "bridge-geometry/1",
+  "frame": "BRIDGE_ZUP",
+  "units": {
+    "length": "m"
+  },
+  "name": "MULTI_3D geometry",
+  "description": "Synthetic horizontal cantilever along bridge X (L = 4 m), fixed at node 1, with tip loads FX = 50 kN, FY = 10 kN, FZ = -20 kN and MX = 5 kN*m at node 2. beta = 0, so local y is vertical: I_strong carries vertical (Z) bending and I_weak horizontal (Y) bending.",
+  "nodes": [
+    {
+      "id": 1,
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 2,
+      "xyz": [
+        4.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "members": [
+    {
+      "id": 1,
+      "i": 1,
+      "j": 2,
+      "group": "MEMBERS"
+    }
+  ]
+}

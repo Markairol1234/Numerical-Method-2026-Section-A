@@ -1,0 +1,165 @@
+{
+  "format": "bridge-definitions/1",
+  "schema_version": "4.2.0",
+  "frame": "BRIDGE_ZUP",
+  "name": "SELF_WEIGHT synthetic cantilever",
+  "description": "Synthetic horizontal cantilever along bridge X (L = 6 m, two 3 m elements), fixed at node 1, loaded only by self-weight (density 7850 kg/m3, A = 0.01 m2, g = 9.81 m/s2), converted to two-node lumped nodal loads along bridge -Z.",
+  "materials": [
+    {
+      "id": "SYN_STEEL",
+      "E": {
+        "value": 200000000000.0,
+        "unit": "Pa",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py SELF_WEIGHT"
+        }
+      },
+      "G": {
+        "value": 77000000000.0,
+        "unit": "Pa",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py SELF_WEIGHT"
+        }
+      },
+      "density": {
+        "value": 7850.0,
+        "unit": "kg/m3",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py SELF_WEIGHT"
+        }
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "SYN_SEC",
+      "A": {
+        "value": 0.01,
+        "unit": "m2",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py SELF_WEIGHT"
+        }
+      },
+      "I_strong": {
+        "value": 2e-05,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py SELF_WEIGHT"
+        }
+      },
+      "I_weak": {
+        "value": 1e-05,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py SELF_WEIGHT"
+        }
+      },
+      "J": {
+        "value": 1e-05,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py SELF_WEIGHT"
+        }
+      }
+    }
+  ],
+  "group_assignments": [
+    {
+      "group": "MEMBERS",
+      "material": "SYN_STEEL",
+      "section": "SYN_SEC",
+      "beta": {
+        "value": 0,
+        "unit": "rad",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py SELF_WEIGHT"
+        }
+      },
+      "release_i": [
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected"
+      ],
+      "release_j": [
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected"
+      ],
+      "provenance": {
+        "basis": "source",
+        "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+        "reference": "workbench_synthetic_benchmarks.py SELF_WEIGHT"
+      }
+    }
+  ],
+  "member_overrides": [],
+  "supports": [
+    {
+      "node": 1,
+      "restraints": [
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained"
+      ],
+      "provenance": {
+        "basis": "source",
+        "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+        "reference": "workbench_synthetic_benchmarks.py SELF_WEIGHT"
+      }
+    }
+  ],
+  "load_cases": [
+    {
+      "id": "SW",
+      "title": "self-weight",
+      "category": "dead",
+      "provenance": {
+        "basis": "source",
+        "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+        "reference": "workbench_synthetic_benchmarks.py SELF_WEIGHT"
+      }
+    }
+  ],
+  "loads": [
+    {
+      "id": "SW-1",
+      "case": "SW",
+      "kind": "self_weight",
+      "direction": "Z",
+      "value": {
+        "value": -1,
+        "unit": "1",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py SELF_WEIGHT"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "format": "bridge-geometry/1",
+  "frame": "BRIDGE_ZUP",
+  "units": {
+    "length": "m"
+  },
+  "name": "BM02 geometry (bridge frame)",
+  "description": "Benchmark library BM02 'Cantilever beam' (frozen, independent references) rewritten in bridge axes: coordinates, supports and loads converted; values and sources unchanged.",
+  "nodes": [
+    {
+      "id": 1,
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 2,
+      "xyz": [
+        3.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "members": [
+    {
+      "id": 1,
+      "i": 1,
+      "j": 2,
+      "group": "MEMBERS"
+    }
+  ]
+}
