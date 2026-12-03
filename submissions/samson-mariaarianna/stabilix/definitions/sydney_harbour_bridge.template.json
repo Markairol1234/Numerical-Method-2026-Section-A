@@ -1,0 +1,662 @@
+{
+  "format": "bridge-definitions/1",
+  "schema_version": "4.2.0",
+  "frame": "BRIDGE_ZUP",
+  "name": "Sydney Harbour Bridge - analysis definitions",
+  "description": "TEMPLATE. Every engineering value is unknown (null). Enter a value only with a documented source (basis 'source') or an explicitly approved assumption (basis 'assumption' with 'approved_by'). Frame BRIDGE_ZUP: X along the bridge, Y transverse, Z up. Placeholder materials and sections are unused until a group refers to them.",
+  "geometry_source": "Photo_Refined_12_Models/sydney_harbour_bridge",
+  "materials": [
+    {
+      "id": "MATERIAL_1",
+      "name": "",
+      "E": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "G": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "density": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "SECTION_ARCH_CHORD",
+      "name": "",
+      "A": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_strong": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_weak": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "J": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    },
+    {
+      "id": "SECTION_ARCH_DIAGONAL",
+      "name": "",
+      "A": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_strong": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_weak": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "J": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    },
+    {
+      "id": "SECTION_ARCH_LATERAL",
+      "name": "",
+      "A": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_strong": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_weak": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "J": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    },
+    {
+      "id": "SECTION_ARCH_TRANSVERSE",
+      "name": "",
+      "A": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_strong": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_weak": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "J": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    },
+    {
+      "id": "SECTION_ARCH_WEB",
+      "name": "",
+      "A": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_strong": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_weak": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "J": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    },
+    {
+      "id": "SECTION_DECK_CHORD",
+      "name": "",
+      "A": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_strong": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_weak": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "J": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    },
+    {
+      "id": "SECTION_DECK_PLAN_BRACE",
+      "name": "",
+      "A": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_strong": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_weak": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "J": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    },
+    {
+      "id": "SECTION_DECK_WEB",
+      "name": "",
+      "A": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_strong": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_weak": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "J": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    },
+    {
+      "id": "SECTION_FLOOR_BEAM",
+      "name": "",
+      "A": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_strong": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_weak": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "J": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    },
+    {
+      "id": "SECTION_HANGER",
+      "name": "",
+      "A": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_strong": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_weak": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "J": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    },
+    {
+      "id": "SECTION_SPANDREL_POST",
+      "name": "",
+      "A": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_strong": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "I_weak": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "J": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    }
+  ],
+  "group_assignments": [
+    {
+      "group": "ARCH_CHORD",
+      "material": null,
+      "section": null,
+      "beta": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "release_i": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "release_j": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "112 members"
+    },
+    {
+      "group": "ARCH_DIAGONAL",
+      "material": null,
+      "section": null,
+      "beta": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "release_i": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "release_j": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "56 members"
+    },
+    {
+      "group": "ARCH_LATERAL",
+      "material": null,
+      "section": null,
+      "beta": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "release_i": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "release_j": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "56 members"
+    },
+    {
+      "group": "ARCH_TRANSVERSE",
+      "material": null,
+      "section": null,
+      "beta": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "release_i": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "release_j": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "58 members"
+    },
+    {
+      "group": "ARCH_WEB",
+      "material": null,
+      "section": null,
+      "beta": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "release_i": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "release_j": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "58 members"
+    },
+    {
+      "group": "DECK_CHORD",
+      "material": null,
+      "section": null,
+      "beta": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "release_i": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "release_j": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "196 members"
+    },
+    {
+      "group": "DECK_PLAN_BRACE",
+      "material": null,
+      "section": null,
+      "beta": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "release_i": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "release_j": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "28 members"
+    },
+    {
+      "group": "DECK_WEB",
+      "material": null,
+      "section": null,
+      "beta": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "release_i": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "release_j": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "114 members"
+    },
+    {
+      "group": "FLOOR_BEAM",
+      "material": null,
+      "section": null,
+      "beta": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "release_i": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "release_j": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "116 members"
+    },
+    {
+      "group": "HANGER",
+      "material": null,
+      "section": null,
+      "beta": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "release_i": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "release_j": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "46 members"
+    },
+    {
+      "group": "SPANDREL_POST",
+      "material": null,
+      "section": null,
+      "beta": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      },
+      "release_i": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "release_j": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "12 members"
+    }
+  ],
+  "member_overrides": [],
+  "supports": [
+    {
+      "node": 204,
+      "restraints": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "source restraint text 'TBD', status 'CONCEPTUAL_SUPPORT_LOCATION_ONLY'; restraints not assigned"
+    },
+    {
+      "node": 232,
+      "restraints": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "source restraint text 'TBD', status 'CONCEPTUAL_SUPPORT_LOCATION_ONLY'; restraints not assigned"
+    },
+    {
+      "node": 262,
+      "restraints": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "source restraint text 'TBD', status 'CONCEPTUAL_SUPPORT_LOCATION_ONLY'; restraints not assigned"
+    },
+    {
+      "node": 290,
+      "restraints": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "provenance": null,
+      "note": "source restraint text 'TBD', status 'CONCEPTUAL_SUPPORT_LOCATION_ONLY'; restraints not assigned"
+    }
+  ],
+  "load_cases": [],
+  "loads": []
+}

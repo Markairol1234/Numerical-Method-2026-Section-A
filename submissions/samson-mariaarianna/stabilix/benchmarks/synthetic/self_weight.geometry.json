@@ -1,0 +1,49 @@
+{
+  "format": "bridge-geometry/1",
+  "frame": "BRIDGE_ZUP",
+  "units": {
+    "length": "m"
+  },
+  "name": "SELF_WEIGHT geometry",
+  "description": "Synthetic horizontal cantilever along bridge X (L = 6 m, two 3 m elements), fixed at node 1, loaded only by self-weight (density 7850 kg/m3, A = 0.01 m2, g = 9.81 m/s2), converted to two-node lumped nodal loads along bridge -Z.",
+  "nodes": [
+    {
+      "id": 1,
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 2,
+      "xyz": [
+        3.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 3,
+      "xyz": [
+        6.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "members": [
+    {
+      "id": 1,
+      "i": 1,
+      "j": 2,
+      "group": "MEMBERS"
+    },
+    {
+      "id": 2,
+      "i": 2,
+      "j": 3,
+      "group": "MEMBERS"
+    }
+  ]
+}

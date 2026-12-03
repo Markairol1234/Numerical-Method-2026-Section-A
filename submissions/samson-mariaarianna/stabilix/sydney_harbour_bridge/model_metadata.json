@@ -1,0 +1,32 @@
+{
+  "name": "Sydney Harbour Bridge",
+  "changes": "Photo revision: deeper side-deck truss and stepped granite pylon outlines with arched recesses; retained the previously referenced main arch envelope.",
+  "reference_facts": {
+    "arch_span_m": 503,
+    "crown_above_water_m": 134
+  },
+  "source_urls": [
+    "https://mhnsw.au/stories/on-this-day/28-jul-1923/"
+  ],
+  "assumptions": "Parabolic chord interpolation, rib spacing, deck datum, web arrangement and all minor geometry are approximations. Architectural pylons are visual-only outlines.",
+  "units": "m",
+  "coordinates": "Bridges: X along bridge, Y transverse. Millau deck Z=0; other bridge Z is an approximate water-level datum. Towers: Z above ground.",
+  "classification": "Landmark-specific conceptual geometry, NOT AS-BUILT / NOT ANALYSIS READY",
+  "visual_context": "Separate architectural outlines, excluded from FEM CSV incidence; optional VISUAL_ONLY DXF layer.",
+  "photo_reference": {
+    "structure": "sydney_harbour_bridge",
+    "local_file": "sydney_harbour_bridge.jpg",
+    "source_page": "https://destinationhistorypod.com/episodes/harbourbridge",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/5e96b5d3cb31dd25c33d48ae/1595570782417-VZJXJV0PLI5F1TWNE35U/Sydney_Harbour_Bridge_seen_from_the_Kirribilli_Lookout%2C_Bradfield_Park%2C_Kirribilli%2C_NSW_07.jpg",
+    "credit": "Destination: History; image attribution on source page",
+    "observed_features": "Stepped granite pylons, recessed arched openings and a substantial trussed deck are clearly visible. Oblique view does not establish a new arch curve.",
+    "image_size": [
+      2500,
+      3333
+    ],
+    "accessed": "2026-10-13",
+    "method": "Downloaded public image and visually inspected; proportions inferred, not calibrated photogrammetry.",
+    "rights": "Rights remain with original creator; consult source page before redistribution."
+  },
+  "photo_accuracy": "Qualitative visual interpretation. No camera calibration, bundle adjustment, surveyed control points or pixel-fitting error estimate."
+}

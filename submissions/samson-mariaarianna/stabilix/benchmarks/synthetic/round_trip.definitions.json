@@ -1,0 +1,272 @@
+{
+  "format": "bridge-definitions/1",
+  "schema_version": "4.2.0",
+  "frame": "BRIDGE_ZUP",
+  "name": "ROUND_TRIP synthetic space frame",
+  "description": "Synthetic space frame: member 1 inclined in the bridge XZ plane, member 2 horizontal along bridge Y (beta = 30 deg), member 3 vertical. Node 1 fixed; node 4 restrains UX, UY, UZ and RY (bridge axes). Loads in several directions at nodes 2 and 3. The pipeline result is compared with a direct Stage 4 run on solver-frame inputs written out by hand.",
+  "materials": [
+    {
+      "id": "SYN_STEEL",
+      "E": {
+        "value": 200000000000.0,
+        "unit": "Pa",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+        }
+      },
+      "G": {
+        "value": 80000000000.0,
+        "unit": "Pa",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+        }
+      },
+      "density": {
+        "value": null,
+        "unit": null,
+        "provenance": null
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "SYN_SEC",
+      "A": {
+        "value": 0.015,
+        "unit": "m2",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+        }
+      },
+      "I_strong": {
+        "value": 4e-05,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+        }
+      },
+      "I_weak": {
+        "value": 1.5e-05,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+        }
+      },
+      "J": {
+        "value": 2.5e-05,
+        "unit": "m4",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+        }
+      }
+    }
+  ],
+  "group_assignments": [
+    {
+      "group": "MEMBERS",
+      "material": "SYN_STEEL",
+      "section": "SYN_SEC",
+      "beta": {
+        "value": 0,
+        "unit": "deg",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+        }
+      },
+      "release_i": [
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected"
+      ],
+      "release_j": [
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected",
+        "connected"
+      ],
+      "provenance": {
+        "basis": "source",
+        "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+        "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+      }
+    }
+  ],
+  "member_overrides": [
+    {
+      "member": 2,
+      "beta": {
+        "value": 30,
+        "unit": "deg",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+        }
+      },
+      "note": "rolled section"
+    }
+  ],
+  "supports": [
+    {
+      "node": 1,
+      "restraints": [
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained",
+        "restrained"
+      ],
+      "provenance": {
+        "basis": "source",
+        "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+        "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+      }
+    },
+    {
+      "node": 4,
+      "restraints": [
+        "restrained",
+        "restrained",
+        "restrained",
+        "free",
+        "restrained",
+        "free"
+      ],
+      "provenance": {
+        "basis": "source",
+        "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+        "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+      }
+    }
+  ],
+  "load_cases": [
+    {
+      "id": "LC1",
+      "title": "mixed loads",
+      "category": "synthetic",
+      "provenance": {
+        "basis": "source",
+        "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+        "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+      }
+    }
+  ],
+  "loads": [
+    {
+      "id": "L1",
+      "case": "LC1",
+      "kind": "nodal",
+      "direction": "FX",
+      "target": 2,
+      "value": {
+        "value": 5.0,
+        "unit": "kN",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+        }
+      }
+    },
+    {
+      "id": "L2",
+      "case": "LC1",
+      "kind": "nodal",
+      "direction": "FY",
+      "target": 2,
+      "value": {
+        "value": -3.0,
+        "unit": "kN",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+        }
+      }
+    },
+    {
+      "id": "L3",
+      "case": "LC1",
+      "kind": "nodal",
+      "direction": "FZ",
+      "target": 2,
+      "value": {
+        "value": -8.0,
+        "unit": "kN",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+        }
+      }
+    },
+    {
+      "id": "L4",
+      "case": "LC1",
+      "kind": "nodal",
+      "direction": "MZ",
+      "target": 2,
+      "value": {
+        "value": 2.0,
+        "unit": "kN*m",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+        }
+      }
+    },
+    {
+      "id": "L5",
+      "case": "LC1",
+      "kind": "nodal",
+      "direction": "FY",
+      "target": 3,
+      "value": {
+        "value": 4.0,
+        "unit": "kN",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+        }
+      }
+    },
+    {
+      "id": "L6",
+      "case": "LC1",
+      "kind": "nodal",
+      "direction": "MX",
+      "target": 3,
+      "value": {
+        "value": 1.5,
+        "unit": "kN*m",
+        "provenance": {
+          "basis": "source",
+          "source": "SYNTHETIC BENCHMARK - chosen test value, not engineering data",
+          "reference": "workbench_synthetic_benchmarks.py ROUND_TRIP"
+        }
+      }
+    }
+  ]
+}

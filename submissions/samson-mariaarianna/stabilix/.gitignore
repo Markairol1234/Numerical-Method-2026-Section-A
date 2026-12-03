@@ -1,0 +1,39 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Build output (the compiled Windows app is attached to a GitHub Release, not committed)
+build/
+dist/
+*.spec.bak
+Stabilix App.zip
+STABILIX.exe
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+tempCodeRunnerFile.py
+
+# Local backups, scratch logs and temporary output
+*.bak
+_backups/
+*.a1poster.bak
+*-backup-*.a1poster
+test_results*.txt
+*_err.txt
+tmp_env.txt
+
+# Excluded pending team review (bridge load-category run status log; original kept in Stabilix Final.zip)
+load_category_analysis_report.csv
+
+# Copyrighted standards text and large local reference dumps (kept out of the public repository)
+_____1g/
+..PARSED/
+_1.2_Icons/
